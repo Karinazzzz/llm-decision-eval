@@ -1,0 +1,828 @@
+arm,match,home,away,slot,actual,majority,blind,final,blind_seconds,final_seconds
+A,1,Ghana,Uruguay,minimax,AWAY,AWAY,AWAY,AWAY,1.62,2.18
+A,1,Ghana,Uruguay,deepseek,AWAY,AWAY,AWAY,SKIP,8.66,13.51
+A,1,Ghana,Uruguay,moonshot,AWAY,AWAY,AWAY,AWAY,3.14,2.77
+A,2,South Korea,Portugal,minimax,HOME,AWAY,AWAY,AWAY,5.22,3.14
+A,2,South Korea,Portugal,deepseek,HOME,AWAY,SKIP,SKIP,8.86,14.31
+A,2,South Korea,Portugal,zhipu,HOME,AWAY,HOME,HOME,15.72,22.37
+A,2,South Korea,Portugal,moonshot,HOME,AWAY,AWAY,AWAY,1.64,2.26
+A,3,Cameroon,Brazil,minimax,HOME,AWAY,AWAY,AWAY,2.82,3.28
+A,3,Cameroon,Brazil,deepseek,HOME,AWAY,AWAY,AWAY,7.4,4.94
+A,3,Cameroon,Brazil,moonshot,HOME,AWAY,AWAY,AWAY,1.58,2.14
+A,4,Serbia,Switzerland,minimax,AWAY,DRAW,SKIP,SKIP,4.98,2.24
+A,4,Serbia,Switzerland,deepseek,AWAY,DRAW,AWAY,DRAW,7.53,13.77
+A,4,Serbia,Switzerland,moonshot,AWAY,DRAW,DRAW,DRAW,2.51,2.91
+A,5,Canada,Morocco,minimax,AWAY,AWAY,AWAY,AWAY,2.63,6.89
+A,5,Canada,Morocco,deepseek,AWAY,AWAY,AWAY,AWAY,6.33,7.73
+A,5,Canada,Morocco,zhipu,AWAY,AWAY,AWAY,AWAY,18.26,26.28
+A,5,Canada,Morocco,moonshot,AWAY,AWAY,AWAY,AWAY,3.45,2.06
+A,6,Croatia,Belgium,minimax,DRAW,AWAY,AWAY,AWAY,1.9,2.36
+A,6,Croatia,Belgium,deepseek,DRAW,AWAY,SKIP,SKIP,14.94,9.0
+A,6,Croatia,Belgium,zhipu,DRAW,AWAY,DRAW,DRAW,12.51,19.09
+A,6,Croatia,Belgium,moonshot,DRAW,AWAY,AWAY,AWAY,2.16,3.08
+A,6,Croatia,Belgium,stepfun,DRAW,AWAY,AWAY,AWAY,5.74,7.32
+A,7,Costa Rica,Germany,minimax,AWAY,,AWAY,AWAY,2.66,1.83
+A,7,Costa Rica,Germany,deepseek,AWAY,,SKIP,SKIP,11.76,8.81
+A,7,Costa Rica,Germany,zhipu,AWAY,,AWAY,SKIP,23.06,11.21
+A,7,Costa Rica,Germany,moonshot,AWAY,,AWAY,AWAY,2.85,2.2
+A,8,Japan,Spain,minimax,HOME,AWAY,AWAY,AWAY,1.81,2.76
+A,8,Japan,Spain,deepseek,HOME,AWAY,AWAY,AWAY,16.3,16.83
+A,8,Japan,Spain,zhipu,HOME,AWAY,HOME,HOME,10.05,26.68
+A,8,Japan,Spain,moonshot,HOME,AWAY,AWAY,AWAY,2.39,2.72
+A,9,Australia,Denmark,minimax,HOME,AWAY,AWAY,AWAY,3.06,2.22
+A,9,Australia,Denmark,deepseek,HOME,AWAY,AWAY,SKIP,13.38,14.87
+A,9,Australia,Denmark,moonshot,HOME,AWAY,AWAY,AWAY,1.7,2.07
+A,10,Tunisia,France,minimax,HOME,AWAY,AWAY,AWAY,3.09,2.51
+A,10,Tunisia,France,deepseek,HOME,AWAY,SKIP,SKIP,20.68,10.94
+A,10,Tunisia,France,zhipu,HOME,AWAY,DRAW,DRAW,21.47,18.0
+A,10,Tunisia,France,moonshot,HOME,AWAY,AWAY,AWAY,2.08,2.23
+A,11,Poland,Argentina,minimax,AWAY,AWAY,AWAY,AWAY,1.75,1.94
+A,11,Poland,Argentina,deepseek,AWAY,AWAY,AWAY,AWAY,11.79,18.69
+A,11,Poland,Argentina,moonshot,AWAY,AWAY,AWAY,AWAY,1.79,1.99
+A,12,Saudi Arabia,Mexico,minimax,AWAY,AWAY,AWAY,AWAY,2.55,3.06
+A,12,Saudi Arabia,Mexico,deepseek,AWAY,AWAY,AWAY,AWAY,10.43,11.11
+A,12,Saudi Arabia,Mexico,zhipu,AWAY,AWAY,AWAY,AWAY,23.85,15.64
+A,12,Saudi Arabia,Mexico,moonshot,AWAY,AWAY,AWAY,AWAY,1.75,1.98
+A,12,Saudi Arabia,Mexico,stepfun,AWAY,AWAY,AWAY,AWAY,9.02,9.36
+A,13,Iran,USA,minimax,AWAY,AWAY,AWAY,AWAY,3.78,4.08
+A,13,Iran,USA,deepseek,AWAY,AWAY,AWAY,SKIP,6.78,11.65
+A,13,Iran,USA,zhipu,AWAY,AWAY,AWAY,AWAY,12.41,20.6
+A,13,Iran,USA,moonshot,AWAY,AWAY,AWAY,AWAY,2.01,2.43
+A,13,Iran,USA,stepfun,AWAY,AWAY,AWAY,AWAY,8.55,41.5
+A,14,Wales,England,minimax,AWAY,AWAY,AWAY,AWAY,1.91,2.87
+A,14,Wales,England,deepseek,AWAY,AWAY,AWAY,AWAY,7.13,12.31
+A,14,Wales,England,moonshot,AWAY,AWAY,AWAY,AWAY,2.24,2.86
+A,15,Ecuador,Senegal,minimax,AWAY,HOME,HOME,SKIP,3.57,3.06
+A,15,Ecuador,Senegal,deepseek,AWAY,HOME,SKIP,AWAY,6.47,14.49
+A,15,Ecuador,Senegal,moonshot,AWAY,HOME,HOME,HOME,1.9,2.03
+A,16,Netherlands,Qatar,minimax,HOME,,HOME,HOME,2.11,2.85
+A,16,Netherlands,Qatar,deepseek,HOME,,HOME,SKIP,8.76,9.4
+A,16,Netherlands,Qatar,zhipu,HOME,,HOME,HOME,9.95,9.4
+A,16,Netherlands,Qatar,moonshot,HOME,,HOME,HOME,2.15,2.18
+A,17,Portugal,Uruguay,minimax,HOME,HOME,HOME,HOME,2.66,2.63
+A,17,Portugal,Uruguay,deepseek,HOME,HOME,HOME,HOME,5.3,9.9
+A,17,Portugal,Uruguay,zhipu,HOME,HOME,HOME,HOME,15.18,12.88
+A,17,Portugal,Uruguay,moonshot,HOME,HOME,HOME,HOME,3.28,1.88
+A,17,Portugal,Uruguay,stepfun,HOME,HOME,HOME,HOME,5.31,7.2
+A,18,South Korea,Ghana,minimax,AWAY,HOME,SKIP,AWAY,1.76,2.46
+A,18,South Korea,Ghana,deepseek,AWAY,HOME,SKIP,SKIP,13.05,6.42
+A,18,South Korea,Ghana,zhipu,AWAY,HOME,HOME,HOME,9.36,17.98
+A,18,South Korea,Ghana,moonshot,AWAY,HOME,HOME,HOME,1.69,2.01
+A,18,South Korea,Ghana,stepfun,AWAY,HOME,SKIP,SKIP,4.23,6.55
+A,19,Brazil,Switzerland,minimax,HOME,HOME,HOME,HOME,3.11,2.15
+A,19,Brazil,Switzerland,deepseek,HOME,HOME,HOME,SKIP,11.63,7.24
+A,19,Brazil,Switzerland,moonshot,HOME,HOME,HOME,HOME,1.92,2.85
+A,19,Brazil,Switzerland,stepfun,HOME,HOME,HOME,HOME,4.31,6.93
+A,20,Cameroon,Serbia,minimax,DRAW,AWAY,AWAY,AWAY,4.89,2.02
+A,20,Cameroon,Serbia,deepseek,DRAW,AWAY,AWAY,AWAY,7.42,10.32
+A,20,Cameroon,Serbia,zhipu,DRAW,AWAY,AWAY,AWAY,15.82,15.46
+A,20,Cameroon,Serbia,moonshot,DRAW,AWAY,AWAY,AWAY,1.75,4.04
+A,20,Cameroon,Serbia,stepfun,DRAW,AWAY,AWAY,AWAY,5.96,6.68
+A,21,Belgium,Morocco,minimax,AWAY,HOME,HOME,HOME,2.08,1.29
+A,21,Belgium,Morocco,deepseek,AWAY,HOME,HOME,SKIP,7.41,14.39
+A,21,Belgium,Morocco,moonshot,AWAY,HOME,HOME,HOME,10.98,3.03
+A,22,Croatia,Canada,minimax,HOME,HOME,SKIP,AWAY,7.01,2.54
+A,22,Croatia,Canada,deepseek,HOME,HOME,HOME,HOME,7.83,9.4
+A,22,Croatia,Canada,zhipu,HOME,HOME,HOME,HOME,15.36,44.4
+A,22,Croatia,Canada,moonshot,HOME,HOME,HOME,HOME,2.15,1.69
+A,22,Croatia,Canada,stepfun,HOME,HOME,HOME,HOME,5.72,227.51
+A,23,Japan,Costa Rica,minimax,AWAY,HOME,HOME,HOME,3.11,2.48
+A,23,Japan,Costa Rica,moonshot,AWAY,HOME,HOME,HOME,1.59,2.99
+A,24,Spain,Germany,minimax,DRAW,HOME,SKIP,SKIP,1.99,3.83
+A,24,Spain,Germany,deepseek,DRAW,HOME,DRAW,SKIP,15.68,17.33
+A,24,Spain,Germany,moonshot,DRAW,HOME,HOME,HOME,1.97,2.76
+A,25,France,Denmark,minimax,HOME,HOME,HOME,HOME,2.58,2.8
+A,25,France,Denmark,deepseek,HOME,HOME,SKIP,SKIP,13.68,7.47
+A,25,France,Denmark,zhipu,HOME,HOME,HOME,HOME,15.95,16.52
+A,25,France,Denmark,moonshot,HOME,HOME,HOME,HOME,1.55,1.94
+A,25,France,Denmark,stepfun,HOME,HOME,HOME,HOME,5.14,9.26
+A,26,Tunisia,Australia,minimax,AWAY,HOME,HOME,HOME,3.06,2.95
+A,26,Tunisia,Australia,deepseek,AWAY,HOME,SKIP,DRAW,13.96,10.77
+A,26,Tunisia,Australia,zhipu,AWAY,HOME,HOME,HOME,9.57,14.82
+A,26,Tunisia,Australia,moonshot,AWAY,HOME,HOME,HOME,2.07,2.15
+A,27,Argentina,Mexico,minimax,HOME,HOME,HOME,HOME,1.63,6.72
+A,27,Argentina,Mexico,deepseek,HOME,HOME,HOME,SKIP,8.44,8.32
+A,27,Argentina,Mexico,zhipu,HOME,HOME,HOME,HOME,8.36,16.99
+A,27,Argentina,Mexico,moonshot,HOME,HOME,HOME,HOME,1.87,2.2
+A,27,Argentina,Mexico,stepfun,HOME,HOME,HOME,HOME,8.37,7.92
+A,28,Poland,Saudi Arabia,minimax,HOME,HOME,HOME,SKIP,2.76,2.1
+A,28,Poland,Saudi Arabia,deepseek,HOME,HOME,HOME,DRAW,13.28,15.0
+A,28,Poland,Saudi Arabia,zhipu,HOME,HOME,HOME,HOME,14.99,18.29
+A,28,Poland,Saudi Arabia,moonshot,HOME,HOME,HOME,HOME,2.32,1.98
+A,29,England,USA,minimax,DRAW,HOME,HOME,HOME,2.06,12.04
+A,29,England,USA,deepseek,DRAW,HOME,HOME,HOME,10.13,9.68
+A,29,England,USA,moonshot,DRAW,HOME,HOME,HOME,1.95,2.13
+A,30,Wales,Iran,minimax,AWAY,HOME,SKIP,HOME,3.69,2.35
+A,30,Wales,Iran,deepseek,AWAY,HOME,HOME,AWAY,5.03,11.9
+A,30,Wales,Iran,zhipu,AWAY,HOME,HOME,HOME,14.13,17.91
+A,30,Wales,Iran,moonshot,AWAY,HOME,HOME,HOME,21.27,19.84
+A,31,Netherlands,Ecuador,minimax,DRAW,HOME,HOME,HOME,5.71,8.19
+A,31,Netherlands,Ecuador,deepseek,DRAW,HOME,HOME,HOME,4.32,6.49
+A,31,Netherlands,Ecuador,moonshot,DRAW,HOME,HOME,HOME,1.56,2.87
+A,32,Qatar,Senegal,minimax,AWAY,AWAY,AWAY,AWAY,2.71,3.48
+A,32,Qatar,Senegal,deepseek,AWAY,AWAY,AWAY,SKIP,7.37,10.59
+A,32,Qatar,Senegal,moonshot,AWAY,AWAY,AWAY,AWAY,2.04,2.05
+A,32,Qatar,Senegal,stepfun,AWAY,AWAY,AWAY,AWAY,5.94,9.37
+A,33,Portugal,Ghana,minimax,HOME,,HOME,HOME,2.21,5.94
+A,33,Portugal,Ghana,deepseek,HOME,,SKIP,SKIP,6.7,3.79
+A,33,Portugal,Ghana,zhipu,HOME,,HOME,SKIP,8.91,7.39
+A,33,Portugal,Ghana,moonshot,HOME,,HOME,HOME,1.68,7.97
+A,33,Portugal,Ghana,stepfun,HOME,,HOME,SKIP,12.05,6.88
+A,34,Uruguay,South Korea,minimax,DRAW,HOME,HOME,SKIP,1.9,2.08
+A,34,Uruguay,South Korea,deepseek,DRAW,HOME,HOME,HOME,4.55,8.8
+A,34,Uruguay,South Korea,moonshot,DRAW,HOME,HOME,HOME,2.05,2.63
+A,34,Uruguay,South Korea,stepfun,DRAW,HOME,HOME,HOME,5.43,6.85
+A,35,Brazil,Serbia,minimax,HOME,HOME,HOME,HOME,2.63,1.63
+A,35,Brazil,Serbia,deepseek,HOME,HOME,HOME,SKIP,5.18,15.01
+A,35,Brazil,Serbia,moonshot,HOME,HOME,HOME,HOME,1.86,1.89
+A,36,Switzerland,Cameroon,minimax,HOME,HOME,HOME,HOME,2.84,2.97
+A,36,Switzerland,Cameroon,deepseek,HOME,HOME,HOME,SKIP,6.34,7.71
+A,36,Switzerland,Cameroon,zhipu,HOME,HOME,HOME,HOME,10.68,14.31
+A,36,Switzerland,Cameroon,moonshot,HOME,HOME,HOME,HOME,2.63,2.03
+A,36,Switzerland,Cameroon,stepfun,HOME,HOME,HOME,HOME,4.2,6.16
+A,37,Belgium,Canada,minimax,HOME,HOME,HOME,HOME,5.07,2.65
+A,37,Belgium,Canada,deepseek,HOME,HOME,HOME,HOME,9.39,13.37
+A,37,Belgium,Canada,moonshot,HOME,HOME,HOME,HOME,1.83,2.15
+A,37,Belgium,Canada,stepfun,HOME,HOME,HOME,HOME,5.79,8.19
+A,38,Morocco,Croatia,minimax,DRAW,AWAY,AWAY,AWAY,2.74,3.02
+A,38,Morocco,Croatia,zhipu,DRAW,AWAY,AWAY,DRAW,10.44,19.75
+A,38,Morocco,Croatia,moonshot,DRAW,AWAY,AWAY,AWAY,2.91,2.09
+A,39,Germany,Japan,minimax,AWAY,HOME,HOME,SKIP,2.64,4.16
+A,39,Germany,Japan,deepseek,AWAY,HOME,SKIP,SKIP,10.52,6.84
+A,39,Germany,Japan,zhipu,AWAY,HOME,HOME,HOME,11.33,11.39
+A,39,Germany,Japan,moonshot,AWAY,HOME,HOME,HOME,1.78,1.85
+A,39,Germany,Japan,stepfun,AWAY,HOME,HOME,HOME,6.35,7.78
+A,40,Spain,Costa Rica,minimax,HOME,,HOME,HOME,1.97,2.87
+A,40,Spain,Costa Rica,deepseek,HOME,,SKIP,SKIP,5.61,4.2
+A,40,Spain,Costa Rica,zhipu,HOME,,HOME,HOME,21.29,14.6
+A,40,Spain,Costa Rica,moonshot,HOME,,HOME,HOME,2.28,2.45
+A,40,Spain,Costa Rica,stepfun,HOME,,HOME,SKIP,6.36,3.9
+A,41,Denmark,Tunisia,minimax,DRAW,HOME,HOME,HOME,2.35,4.76
+A,41,Denmark,Tunisia,deepseek,DRAW,HOME,HOME,SKIP,4.6,44.2
+A,41,Denmark,Tunisia,zhipu,DRAW,HOME,HOME,HOME,9.33,17.52
+A,41,Denmark,Tunisia,moonshot,DRAW,HOME,HOME,HOME,2.37,2.06
+A,41,Denmark,Tunisia,stepfun,DRAW,HOME,HOME,HOME,5.14,7.22
+A,42,France,Australia,minimax,HOME,,HOME,HOME,2.23,1.77
+A,42,France,Australia,deepseek,HOME,,SKIP,SKIP,10.24,4.38
+A,42,France,Australia,zhipu,HOME,,HOME,HOME,10.76,21.02
+A,42,France,Australia,moonshot,HOME,,HOME,HOME,1.85,2.16
+A,42,France,Australia,stepfun,HOME,,SKIP,SKIP,7.87,5.21
+A,43,Argentina,Saudi Arabia,minimax,AWAY,,HOME,HOME,2.91,3.85
+A,43,Argentina,Saudi Arabia,deepseek,AWAY,,SKIP,SKIP,9.96,6.1
+A,43,Argentina,Saudi Arabia,zhipu,AWAY,,HOME,SKIP,13.68,10.74
+A,43,Argentina,Saudi Arabia,moonshot,AWAY,,HOME,HOME,1.74,1.72
+A,43,Argentina,Saudi Arabia,stepfun,AWAY,,SKIP,SKIP,6.3,6.72
+A,44,Mexico,Poland,minimax,DRAW,HOME,DRAW,DRAW,2.55,2.42
+A,44,Mexico,Poland,deepseek,DRAW,HOME,SKIP,DRAW,6.48,13.4
+A,44,Mexico,Poland,zhipu,DRAW,HOME,HOME,HOME,16.6,20.34
+A,44,Mexico,Poland,moonshot,DRAW,HOME,HOME,HOME,2.03,1.67
+A,45,England,Iran,minimax,HOME,HOME,HOME,HOME,5.02,1.67
+A,45,England,Iran,deepseek,HOME,HOME,HOME,HOME,8.88,6.62
+A,45,England,Iran,zhipu,HOME,HOME,HOME,HOME,14.62,22.35
+A,45,England,Iran,moonshot,HOME,HOME,HOME,HOME,1.98,1.7
+A,46,USA,Wales,minimax,DRAW,HOME,SKIP,SKIP,2.33,3.83
+A,46,USA,Wales,deepseek,DRAW,HOME,DRAW,DRAW,6.45,12.38
+A,46,USA,Wales,moonshot,DRAW,HOME,DRAW,DRAW,1.83,1.79
+A,47,Senegal,Netherlands,minimax,AWAY,AWAY,AWAY,AWAY,4.07,2.56
+A,47,Senegal,Netherlands,deepseek,AWAY,AWAY,AWAY,AWAY,4.57,7.98
+A,47,Senegal,Netherlands,moonshot,AWAY,AWAY,AWAY,AWAY,1.7,2.05
+A,47,Senegal,Netherlands,stepfun,AWAY,AWAY,AWAY,AWAY,6.81,7.17
+A,48,Qatar,Ecuador,minimax,AWAY,AWAY,AWAY,AWAY,2.73,2.85
+A,48,Qatar,Ecuador,deepseek,AWAY,AWAY,AWAY,SKIP,6.66,9.12
+A,48,Qatar,Ecuador,zhipu,AWAY,AWAY,AWAY,AWAY,12.88,26.35
+A,48,Qatar,Ecuador,moonshot,AWAY,AWAY,AWAY,AWAY,1.65,1.95
+A,49,Argentina,France,minimax,HOME,HOME,HOME,SKIP,2.54,4.18
+A,49,Argentina,France,deepseek,HOME,HOME,DRAW,DRAW,7.88,11.09
+A,49,Argentina,France,moonshot,HOME,HOME,HOME,DRAW,2.55,2.15
+A,49,Argentina,France,stepfun,HOME,HOME,HOME,HOME,9.51,8.91
+A,50,Croatia,Morocco,minimax,HOME,HOME,HOME,HOME,1.8,2.34
+A,50,Croatia,Morocco,deepseek,HOME,HOME,HOME,HOME,5.18,13.01
+A,50,Croatia,Morocco,zhipu,HOME,HOME,HOME,HOME,14.17,16.71
+A,50,Croatia,Morocco,moonshot,HOME,HOME,HOME,HOME,1.64,1.61
+A,50,Croatia,Morocco,stepfun,HOME,HOME,HOME,SKIP,4.97,9.02
+A,51,France,Morocco,minimax,HOME,HOME,HOME,HOME,1.73,1.47
+A,51,France,Morocco,deepseek,HOME,HOME,HOME,HOME,4.59,11.39
+A,51,France,Morocco,zhipu,HOME,HOME,HOME,HOME,10.66,13.76
+A,51,France,Morocco,moonshot,HOME,HOME,HOME,HOME,1.94,1.96
+A,51,France,Morocco,stepfun,HOME,HOME,HOME,HOME,6.57,9.27
+A,52,Argentina,Croatia,minimax,HOME,HOME,HOME,HOME,2.11,2.85
+A,52,Argentina,Croatia,deepseek,HOME,HOME,SKIP,SKIP,15.02,13.47
+A,52,Argentina,Croatia,zhipu,HOME,HOME,HOME,HOME,10.23,11.65
+A,52,Argentina,Croatia,moonshot,HOME,HOME,HOME,HOME,1.92,2.12
+A,53,England,France,minimax,AWAY,AWAY,SKIP,SKIP,3.91,3.48
+A,53,England,France,deepseek,AWAY,AWAY,SKIP,AWAY,10.05,13.42
+A,53,England,France,moonshot,AWAY,AWAY,HOME,HOME,2.04,2.27
+A,53,England,France,stepfun,AWAY,AWAY,AWAY,AWAY,10.84,8.26
+A,54,Morocco,Portugal,minimax,HOME,HOME,AWAY,AWAY,2.71,4.29
+A,54,Morocco,Portugal,deepseek,HOME,HOME,HOME,HOME,9.39,14.02
+A,54,Morocco,Portugal,zhipu,HOME,HOME,HOME,HOME,15.97,17.61
+A,54,Morocco,Portugal,moonshot,HOME,HOME,AWAY,AWAY,2.75,2.35
+A,55,Croatia,Brazil,minimax,HOME,DRAW,AWAY,AWAY,7.91,407.0
+A,55,Croatia,Brazil,deepseek,HOME,DRAW,DRAW,DRAW,9.63,13.51
+A,55,Croatia,Brazil,moonshot,HOME,DRAW,AWAY,AWAY,1.64,2.25
+A,56,Netherlands,Argentina,minimax,AWAY,AWAY,AWAY,AWAY,5.05,7.33
+A,56,Netherlands,Argentina,deepseek,AWAY,AWAY,DRAW,DRAW,5.47,10.7
+A,56,Netherlands,Argentina,moonshot,AWAY,AWAY,AWAY,AWAY,2.59,2.43
+A,56,Netherlands,Argentina,stepfun,AWAY,AWAY,AWAY,AWAY,6.08,9.73
+A,57,Morocco,Spain,minimax,HOME,DRAW,AWAY,AWAY,1.44,2.35
+A,57,Morocco,Spain,deepseek,HOME,DRAW,SKIP,AWAY,12.28,9.83
+A,57,Morocco,Spain,zhipu,HOME,DRAW,DRAW,DRAW,13.0,24.34
+A,57,Morocco,Spain,moonshot,HOME,DRAW,AWAY,AWAY,2.29,2.82
+A,58,Portugal,Switzerland,minimax,HOME,HOME,HOME,HOME,1.98,7.74
+A,58,Portugal,Switzerland,deepseek,HOME,HOME,HOME,HOME,16.67,14.37
+A,58,Portugal,Switzerland,zhipu,HOME,HOME,HOME,HOME,13.1,14.78
+A,58,Portugal,Switzerland,moonshot,HOME,HOME,HOME,HOME,1.91,2.55
+A,59,Brazil,South Korea,minimax,HOME,,SKIP,HOME,6.17,4.86
+A,59,Brazil,South Korea,deepseek,HOME,,SKIP,SKIP,6.42,5.3
+A,59,Brazil,South Korea,zhipu,HOME,,HOME,HOME,18.38,7.7
+A,59,Brazil,South Korea,moonshot,HOME,,HOME,HOME,2.46,2.17
+A,59,Brazil,South Korea,stepfun,HOME,,HOME,SKIP,8.69,10.97
+A,60,Japan,Croatia,minimax,AWAY,AWAY,AWAY,AWAY,2.24,4.57
+A,60,Japan,Croatia,deepseek,AWAY,AWAY,DRAW,DRAW,8.45,10.15
+A,60,Japan,Croatia,zhipu,AWAY,AWAY,AWAY,DRAW,14.05,11.69
+A,60,Japan,Croatia,moonshot,AWAY,AWAY,AWAY,AWAY,1.62,2.43
+A,60,Japan,Croatia,stepfun,AWAY,AWAY,AWAY,AWAY,7.78,10.04
+A,61,England,Senegal,minimax,HOME,HOME,HOME,HOME,2.45,1.25
+A,61,England,Senegal,deepseek,HOME,HOME,HOME,HOME,6.82,7.78
+A,61,England,Senegal,zhipu,HOME,HOME,HOME,HOME,8.15,26.69
+A,61,England,Senegal,moonshot,HOME,HOME,HOME,HOME,1.93,2.3
+A,61,England,Senegal,stepfun,HOME,HOME,HOME,HOME,4.86,7.04
+A,62,France,Poland,minimax,HOME,HOME,HOME,SKIP,4.04,2.35
+A,62,France,Poland,deepseek,HOME,HOME,HOME,HOME,8.27,10.98
+A,62,France,Poland,zhipu,HOME,HOME,HOME,HOME,14.01,16.02
+A,62,France,Poland,moonshot,HOME,HOME,HOME,HOME,1.73,3.89
+A,62,France,Poland,stepfun,HOME,HOME,HOME,HOME,6.86,10.63
+A,63,Argentina,Australia,minimax,HOME,,HOME,HOME,5.03,1.87
+A,63,Argentina,Australia,deepseek,HOME,,SKIP,HOME,45.44,8.17
+A,63,Argentina,Australia,zhipu,HOME,,HOME,HOME,11.32,14.05
+A,63,Argentina,Australia,moonshot,HOME,,HOME,HOME,1.76,2.62
+A,63,Argentina,Australia,stepfun,HOME,,HOME,SKIP,7.6,10.2
+A,64,Netherlands,USA,minimax,HOME,HOME,HOME,HOME,2.06,2.45
+A,64,Netherlands,USA,deepseek,HOME,HOME,SKIP,HOME,8.36,5.44
+A,64,Netherlands,USA,zhipu,HOME,HOME,HOME,HOME,7.25,11.27
+A,64,Netherlands,USA,moonshot,HOME,HOME,HOME,HOME,1.86,2.54
+A,64,Netherlands,USA,stepfun,HOME,HOME,HOME,HOME,5.43,7.08
+B,1,Ghana,Uruguay,minimax,AWAY,AWAY,AWAY,AWAY,4.09,2.02
+B,1,Ghana,Uruguay,deepseek,AWAY,AWAY,AWAY,AWAY,6.42,10.24
+B,1,Ghana,Uruguay,zhipu,AWAY,AWAY,AWAY,AWAY,9.02,11.55
+B,1,Ghana,Uruguay,moonshot,AWAY,AWAY,AWAY,AWAY,1.71,1.9
+B,1,Ghana,Uruguay,stepfun,AWAY,AWAY,AWAY,AWAY,6.65,7.85
+B,2,South Korea,Portugal,minimax,HOME,AWAY,AWAY,AWAY,1.92,1.69
+B,2,South Korea,Portugal,deepseek,HOME,AWAY,SKIP,SKIP,7.58,7.51
+B,2,South Korea,Portugal,zhipu,HOME,AWAY,DRAW,DRAW,11.67,11.33
+B,2,South Korea,Portugal,moonshot,HOME,AWAY,AWAY,AWAY,1.69,3.21
+B,2,South Korea,Portugal,stepfun,HOME,AWAY,AWAY,AWAY,7.33,10.59
+B,3,Cameroon,Brazil,minimax,HOME,AWAY,AWAY,AWAY,2.89,1.74
+B,3,Cameroon,Brazil,deepseek,HOME,AWAY,AWAY,AWAY,4.5,5.22
+B,3,Cameroon,Brazil,moonshot,HOME,AWAY,AWAY,AWAY,1.65,2.15
+B,4,Serbia,Switzerland,minimax,AWAY,HOME,SKIP,AWAY,3.28,1.91
+B,4,Serbia,Switzerland,deepseek,AWAY,HOME,SKIP,SKIP,7.83,9.35
+B,4,Serbia,Switzerland,zhipu,AWAY,HOME,HOME,HOME,10.23,10.5
+B,4,Serbia,Switzerland,moonshot,AWAY,HOME,DRAW,DRAW,2.11,1.72
+B,5,Canada,Morocco,minimax,AWAY,AWAY,AWAY,AWAY,3.56,3.26
+B,5,Canada,Morocco,deepseek,AWAY,AWAY,AWAY,AWAY,5.95,7.28
+B,5,Canada,Morocco,zhipu,AWAY,AWAY,AWAY,AWAY,9.19,6.18
+B,5,Canada,Morocco,moonshot,AWAY,AWAY,AWAY,AWAY,1.46,1.98
+B,5,Canada,Morocco,stepfun,AWAY,AWAY,AWAY,AWAY,6.9,6.49
+B,6,Croatia,Belgium,minimax,DRAW,AWAY,SKIP,AWAY,2.54,2.35
+B,6,Croatia,Belgium,deepseek,DRAW,AWAY,AWAY,DRAW,7.75,8.68
+B,6,Croatia,Belgium,zhipu,DRAW,AWAY,DRAW,DRAW,9.69,10.68
+B,6,Croatia,Belgium,moonshot,DRAW,AWAY,AWAY,AWAY,2.03,1.55
+B,6,Croatia,Belgium,stepfun,DRAW,AWAY,AWAY,AWAY,4.63,7.13
+B,7,Costa Rica,Germany,minimax,AWAY,,AWAY,AWAY,2.17,2.78
+B,7,Costa Rica,Germany,deepseek,AWAY,,SKIP,SKIP,8.75,9.42
+B,7,Costa Rica,Germany,moonshot,AWAY,,AWAY,AWAY,1.48,1.45
+B,8,Japan,Spain,minimax,HOME,AWAY,AWAY,AWAY,2.09,2.46
+B,8,Japan,Spain,deepseek,HOME,AWAY,AWAY,AWAY,5.98,10.81
+B,8,Japan,Spain,moonshot,HOME,AWAY,AWAY,AWAY,1.51,1.83
+B,9,Australia,Denmark,minimax,HOME,AWAY,AWAY,AWAY,2.17,2.38
+B,9,Australia,Denmark,deepseek,HOME,AWAY,SKIP,AWAY,12.19,6.53
+B,9,Australia,Denmark,moonshot,HOME,AWAY,AWAY,AWAY,1.51,2.22
+B,9,Australia,Denmark,stepfun,HOME,AWAY,AWAY,AWAY,38.28,8.94
+B,10,Tunisia,France,minimax,HOME,AWAY,AWAY,AWAY,2.59,3.07
+B,10,Tunisia,France,deepseek,HOME,AWAY,AWAY,AWAY,4.18,4.71
+B,10,Tunisia,France,zhipu,HOME,AWAY,AWAY,AWAY,13.6,14.75
+B,10,Tunisia,France,moonshot,HOME,AWAY,AWAY,AWAY,1.57,2.54
+B,11,Poland,Argentina,minimax,AWAY,AWAY,AWAY,AWAY,1.92,2.06
+B,11,Poland,Argentina,deepseek,AWAY,AWAY,AWAY,AWAY,9.5,5.68
+B,11,Poland,Argentina,zhipu,AWAY,AWAY,AWAY,AWAY,8.15,13.11
+B,11,Poland,Argentina,moonshot,AWAY,AWAY,AWAY,AWAY,1.66,2.2
+B,11,Poland,Argentina,stepfun,AWAY,AWAY,AWAY,AWAY,5.53,8.71
+B,12,Saudi Arabia,Mexico,minimax,AWAY,AWAY,AWAY,AWAY,1.89,3.34
+B,12,Saudi Arabia,Mexico,deepseek,AWAY,AWAY,SKIP,SKIP,10.08,8.91
+B,12,Saudi Arabia,Mexico,zhipu,AWAY,AWAY,AWAY,AWAY,7.9,7.27
+B,12,Saudi Arabia,Mexico,moonshot,AWAY,AWAY,AWAY,AWAY,2.48,2.21
+B,13,Iran,USA,minimax,AWAY,AWAY,AWAY,AWAY,2.21,6.0
+B,13,Iran,USA,zhipu,AWAY,AWAY,AWAY,AWAY,8.57,8.11
+B,13,Iran,USA,moonshot,AWAY,AWAY,AWAY,AWAY,1.82,13.5
+B,13,Iran,USA,stepfun,AWAY,AWAY,AWAY,AWAY,10.13,9.34
+B,14,Wales,England,minimax,AWAY,AWAY,AWAY,AWAY,2.26,3.27
+B,14,Wales,England,deepseek,AWAY,AWAY,AWAY,AWAY,6.46,6.05
+B,14,Wales,England,zhipu,AWAY,AWAY,AWAY,AWAY,8.52,14.49
+B,14,Wales,England,stepfun,AWAY,AWAY,AWAY,AWAY,9.44,8.04
+B,15,Ecuador,Senegal,minimax,AWAY,HOME,SKIP,SKIP,2.19,1.67
+B,15,Ecuador,Senegal,deepseek,AWAY,HOME,DRAW,DRAW,9.65,8.25
+B,15,Ecuador,Senegal,zhipu,AWAY,HOME,HOME,HOME,8.77,14.37
+B,15,Ecuador,Senegal,moonshot,AWAY,HOME,HOME,HOME,11.02,26.09
+B,15,Ecuador,Senegal,stepfun,AWAY,HOME,HOME,HOME,26.42,6.4
+B,16,Netherlands,Qatar,minimax,HOME,,HOME,SKIP,1.75,1.98
+B,16,Netherlands,Qatar,deepseek,HOME,,HOME,SKIP,7.08,4.94
+B,16,Netherlands,Qatar,zhipu,HOME,,HOME,HOME,8.48,9.63
+B,16,Netherlands,Qatar,moonshot,HOME,,HOME,HOME,21.28,11.2
+B,16,Netherlands,Qatar,stepfun,HOME,,HOME,SKIP,3.75,7.95
+B,17,Portugal,Uruguay,minimax,HOME,HOME,HOME,HOME,2.88,3.05
+B,17,Portugal,Uruguay,deepseek,HOME,HOME,HOME,HOME,4.03,15.88
+B,17,Portugal,Uruguay,zhipu,HOME,HOME,HOME,HOME,3.11,8.01
+B,17,Portugal,Uruguay,moonshot,HOME,HOME,HOME,HOME,18.56,24.57
+B,18,South Korea,Ghana,minimax,AWAY,HOME,SKIP,SKIP,5.31,2.92
+B,18,South Korea,Ghana,deepseek,AWAY,HOME,SKIP,SKIP,9.11,6.46
+B,18,South Korea,Ghana,zhipu,AWAY,HOME,HOME,HOME,10.97,15.45
+B,18,South Korea,Ghana,moonshot,AWAY,HOME,HOME,HOME,4.14,10.65
+B,18,South Korea,Ghana,stepfun,AWAY,HOME,SKIP,SKIP,3.63,4.93
+B,19,Brazil,Switzerland,minimax,HOME,HOME,HOME,HOME,5.31,1.88
+B,19,Brazil,Switzerland,deepseek,HOME,HOME,SKIP,SKIP,10.02,5.55
+B,19,Brazil,Switzerland,zhipu,HOME,HOME,HOME,HOME,15.17,13.35
+B,19,Brazil,Switzerland,moonshot,HOME,HOME,HOME,HOME,5.36,7.26
+B,19,Brazil,Switzerland,stepfun,HOME,HOME,HOME,HOME,4.49,7.41
+B,20,Cameroon,Serbia,minimax,DRAW,AWAY,SKIP,AWAY,2.77,3.45
+B,20,Cameroon,Serbia,deepseek,DRAW,AWAY,AWAY,AWAY,7.66,5.0
+B,20,Cameroon,Serbia,zhipu,DRAW,AWAY,AWAY,AWAY,15.98,7.93
+B,20,Cameroon,Serbia,moonshot,DRAW,AWAY,AWAY,AWAY,2.66,2.23
+B,21,Belgium,Morocco,minimax,AWAY,HOME,HOME,HOME,2.77,1.62
+B,21,Belgium,Morocco,deepseek,AWAY,HOME,HOME,HOME,8.35,7.95
+B,21,Belgium,Morocco,zhipu,AWAY,HOME,DRAW,DRAW,13.13,10.78
+B,21,Belgium,Morocco,moonshot,AWAY,HOME,HOME,HOME,1.93,1.86
+B,22,Croatia,Canada,minimax,HOME,HOME,HOME,HOME,2.24,2.05
+B,22,Croatia,Canada,deepseek,HOME,HOME,HOME,HOME,8.66,8.19
+B,22,Croatia,Canada,zhipu,HOME,HOME,HOME,HOME,7.54,8.58
+B,22,Croatia,Canada,moonshot,HOME,HOME,HOME,HOME,1.67,1.92
+B,22,Croatia,Canada,stepfun,HOME,HOME,HOME,HOME,7.01,8.96
+B,23,Japan,Costa Rica,minimax,AWAY,HOME,HOME,HOME,2.53,2.31
+B,23,Japan,Costa Rica,deepseek,AWAY,HOME,HOME,HOME,13.49,5.4
+B,23,Japan,Costa Rica,zhipu,AWAY,HOME,HOME,HOME,9.93,16.95
+B,23,Japan,Costa Rica,moonshot,AWAY,HOME,HOME,HOME,2.04,3.16
+B,23,Japan,Costa Rica,stepfun,AWAY,HOME,HOME,HOME,6.65,9.39
+B,24,Spain,Germany,minimax,DRAW,HOME,DRAW,SKIP,3.06,4.08
+B,24,Spain,Germany,deepseek,DRAW,HOME,DRAW,DRAW,7.92,9.98
+B,24,Spain,Germany,zhipu,DRAW,HOME,HOME,HOME,9.68,10.23
+B,24,Spain,Germany,moonshot,DRAW,HOME,DRAW,DRAW,1.94,1.85
+B,24,Spain,Germany,stepfun,DRAW,HOME,HOME,HOME,9.85,7.62
+B,25,France,Denmark,minimax,HOME,HOME,HOME,HOME,2.9,1.7
+B,25,France,Denmark,deepseek,HOME,HOME,HOME,HOME,13.27,9.06
+B,25,France,Denmark,zhipu,HOME,HOME,HOME,HOME,7.7,9.19
+B,25,France,Denmark,moonshot,HOME,HOME,HOME,HOME,1.65,1.92
+B,25,France,Denmark,stepfun,HOME,HOME,HOME,HOME,6.79,7.57
+B,26,Tunisia,Australia,minimax,AWAY,HOME,SKIP,SKIP,1.8,3.77
+B,26,Tunisia,Australia,deepseek,AWAY,HOME,HOME,SKIP,7.55,16.89
+B,26,Tunisia,Australia,zhipu,AWAY,HOME,HOME,HOME,11.95,17.64
+B,26,Tunisia,Australia,moonshot,AWAY,HOME,HOME,HOME,1.7,2.11
+B,27,Argentina,Mexico,minimax,HOME,HOME,HOME,HOME,2.81,6.59
+B,27,Argentina,Mexico,deepseek,HOME,HOME,HOME,HOME,7.21,9.15
+B,27,Argentina,Mexico,zhipu,HOME,HOME,HOME,HOME,11.22,9.97
+B,27,Argentina,Mexico,moonshot,HOME,HOME,HOME,HOME,2.2,1.69
+B,28,Poland,Saudi Arabia,minimax,HOME,HOME,HOME,HOME,2.44,1.77
+B,28,Poland,Saudi Arabia,deepseek,HOME,HOME,HOME,HOME,5.73,7.13
+B,28,Poland,Saudi Arabia,zhipu,HOME,HOME,HOME,HOME,7.73,14.29
+B,28,Poland,Saudi Arabia,moonshot,HOME,HOME,HOME,HOME,1.46,1.84
+B,29,England,USA,minimax,DRAW,HOME,HOME,HOME,2.96,4.22
+B,29,England,USA,deepseek,DRAW,HOME,HOME,HOME,7.05,9.79
+B,29,England,USA,zhipu,DRAW,HOME,HOME,HOME,8.96,12.06
+B,29,England,USA,moonshot,DRAW,HOME,HOME,HOME,1.61,1.78
+B,29,England,USA,stepfun,DRAW,HOME,HOME,HOME,9.84,7.77
+B,30,Wales,Iran,minimax,AWAY,HOME,SKIP,HOME,2.0,8.77
+B,30,Wales,Iran,deepseek,AWAY,HOME,HOME,HOME,4.76,8.81
+B,30,Wales,Iran,zhipu,AWAY,HOME,HOME,HOME,18.74,12.67
+B,30,Wales,Iran,moonshot,AWAY,HOME,HOME,HOME,3.28,1.62
+B,30,Wales,Iran,stepfun,AWAY,HOME,SKIP,SKIP,6.24,9.32
+B,31,Netherlands,Ecuador,minimax,DRAW,HOME,HOME,SKIP,2.37,7.55
+B,31,Netherlands,Ecuador,deepseek,DRAW,HOME,HOME,HOME,6.46,9.23
+B,31,Netherlands,Ecuador,zhipu,DRAW,HOME,HOME,HOME,11.27,10.83
+B,31,Netherlands,Ecuador,moonshot,DRAW,HOME,HOME,HOME,3.07,1.78
+B,31,Netherlands,Ecuador,stepfun,DRAW,HOME,HOME,HOME,5.58,6.23
+B,32,Qatar,Senegal,minimax,AWAY,AWAY,AWAY,AWAY,2.19,3.21
+B,32,Qatar,Senegal,deepseek,AWAY,AWAY,AWAY,AWAY,7.24,5.99
+B,32,Qatar,Senegal,zhipu,AWAY,AWAY,AWAY,AWAY,15.44,15.19
+B,32,Qatar,Senegal,moonshot,AWAY,AWAY,AWAY,AWAY,1.84,2.46
+B,32,Qatar,Senegal,stepfun,AWAY,AWAY,AWAY,AWAY,4.54,6.19
+B,33,Portugal,Ghana,minimax,HOME,,HOME,SKIP,2.35,1.23
+B,33,Portugal,Ghana,deepseek,HOME,,HOME,SKIP,10.31,5.36
+B,33,Portugal,Ghana,zhipu,HOME,,HOME,HOME,14.88,16.02
+B,33,Portugal,Ghana,moonshot,HOME,,HOME,HOME,2.06,1.55
+B,34,Uruguay,South Korea,minimax,DRAW,HOME,HOME,HOME,3.23,4.7
+B,34,Uruguay,South Korea,deepseek,DRAW,HOME,SKIP,HOME,9.34,10.24
+B,34,Uruguay,South Korea,zhipu,DRAW,HOME,HOME,HOME,9.8,12.02
+B,34,Uruguay,South Korea,moonshot,DRAW,HOME,HOME,HOME,1.74,2.35
+B,34,Uruguay,South Korea,stepfun,DRAW,HOME,HOME,HOME,6.53,8.78
+B,35,Brazil,Serbia,minimax,HOME,HOME,HOME,HOME,3.22,3.1
+B,35,Brazil,Serbia,deepseek,HOME,HOME,HOME,HOME,12.12,15.24
+B,35,Brazil,Serbia,zhipu,HOME,HOME,HOME,HOME,19.46,9.52
+B,35,Brazil,Serbia,moonshot,HOME,HOME,HOME,HOME,1.49,2.35
+B,36,Switzerland,Cameroon,minimax,HOME,HOME,HOME,HOME,3.31,2.56
+B,36,Switzerland,Cameroon,deepseek,HOME,HOME,HOME,HOME,4.53,7.88
+B,36,Switzerland,Cameroon,zhipu,HOME,HOME,HOME,HOME,19.37,15.09
+B,36,Switzerland,Cameroon,moonshot,HOME,HOME,HOME,HOME,1.69,2.43
+B,36,Switzerland,Cameroon,stepfun,HOME,HOME,HOME,HOME,7.07,6.19
+B,37,Belgium,Canada,minimax,HOME,HOME,HOME,HOME,4.2,4.44
+B,37,Belgium,Canada,deepseek,HOME,HOME,HOME,HOME,6.63,10.26
+B,37,Belgium,Canada,zhipu,HOME,HOME,HOME,HOME,9.53,7.86
+B,37,Belgium,Canada,moonshot,HOME,HOME,HOME,HOME,1.93,1.92
+B,38,Morocco,Croatia,minimax,DRAW,AWAY,AWAY,AWAY,4.81,1.91
+B,38,Morocco,Croatia,deepseek,DRAW,AWAY,AWAY,AWAY,6.17,7.31
+B,38,Morocco,Croatia,zhipu,DRAW,AWAY,AWAY,DRAW,13.19,26.81
+B,38,Morocco,Croatia,moonshot,DRAW,AWAY,AWAY,AWAY,3.49,2.13
+B,38,Morocco,Croatia,stepfun,DRAW,AWAY,AWAY,AWAY,4.62,6.52
+B,39,Germany,Japan,minimax,AWAY,HOME,HOME,HOME,2.15,2.62
+B,39,Germany,Japan,zhipu,AWAY,HOME,HOME,HOME,15.77,15.99
+B,39,Germany,Japan,moonshot,AWAY,HOME,HOME,HOME,1.74,1.91
+B,40,Spain,Costa Rica,minimax,HOME,,HOME,HOME,3.15,5.84
+B,40,Spain,Costa Rica,deepseek,HOME,,HOME,SKIP,8.08,10.5
+B,40,Spain,Costa Rica,zhipu,HOME,,HOME,HOME,14.61,16.48
+B,40,Spain,Costa Rica,moonshot,HOME,,HOME,HOME,1.97,1.73
+B,40,Spain,Costa Rica,stepfun,HOME,,HOME,SKIP,8.17,8.12
+B,41,Denmark,Tunisia,minimax,DRAW,HOME,HOME,HOME,1.98,3.56
+B,41,Denmark,Tunisia,deepseek,DRAW,HOME,HOME,HOME,6.76,8.06
+B,41,Denmark,Tunisia,zhipu,DRAW,HOME,HOME,HOME,10.0,11.58
+B,41,Denmark,Tunisia,moonshot,DRAW,HOME,HOME,HOME,1.5,1.92
+B,41,Denmark,Tunisia,stepfun,DRAW,HOME,HOME,HOME,6.72,5.13
+B,42,France,Australia,minimax,HOME,,HOME,HOME,4.14,3.35
+B,42,France,Australia,deepseek,HOME,,HOME,SKIP,10.25,10.32
+B,42,France,Australia,zhipu,HOME,,HOME,HOME,9.54,10.45
+B,42,France,Australia,moonshot,HOME,,HOME,HOME,1.69,2.32
+B,42,France,Australia,stepfun,HOME,,HOME,SKIP,7.02,8.23
+B,43,Argentina,Saudi Arabia,minimax,AWAY,,HOME,HOME,3.59,3.26
+B,43,Argentina,Saudi Arabia,deepseek,AWAY,,SKIP,SKIP,8.34,8.4
+B,43,Argentina,Saudi Arabia,zhipu,AWAY,,HOME,SKIP,18.74,15.61
+B,43,Argentina,Saudi Arabia,moonshot,AWAY,,HOME,HOME,3.98,1.83
+B,44,Mexico,Poland,minimax,DRAW,DRAW,HOME,HOME,2.05,1.83
+B,44,Mexico,Poland,deepseek,DRAW,DRAW,DRAW,DRAW,11.84,9.34
+B,44,Mexico,Poland,zhipu,DRAW,DRAW,DRAW,DRAW,16.95,19.72
+B,44,Mexico,Poland,moonshot,DRAW,DRAW,HOME,HOME,1.82,2.3
+B,45,England,Iran,minimax,HOME,HOME,HOME,HOME,2.71,5.78
+B,45,England,Iran,deepseek,HOME,HOME,HOME,HOME,13.18,12.05
+B,45,England,Iran,zhipu,HOME,HOME,HOME,HOME,12.42,12.71
+B,45,England,Iran,moonshot,HOME,HOME,HOME,HOME,1.49,2.41
+B,45,England,Iran,stepfun,HOME,HOME,HOME,HOME,7.01,6.28
+B,46,USA,Wales,minimax,DRAW,HOME,HOME,HOME,3.21,1.96
+B,46,USA,Wales,deepseek,DRAW,HOME,HOME,SKIP,5.83,16.16
+B,46,USA,Wales,zhipu,DRAW,HOME,HOME,HOME,18.72,14.28
+B,46,USA,Wales,moonshot,DRAW,HOME,HOME,DRAW,1.92,3.95
+B,46,USA,Wales,stepfun,DRAW,HOME,HOME,HOME,4.53,8.25
+B,47,Senegal,Netherlands,minimax,AWAY,AWAY,AWAY,AWAY,3.54,2.94
+B,47,Senegal,Netherlands,deepseek,AWAY,AWAY,AWAY,AWAY,5.81,5.74
+B,47,Senegal,Netherlands,zhipu,AWAY,AWAY,AWAY,AWAY,10.03,9.64
+B,47,Senegal,Netherlands,moonshot,AWAY,AWAY,AWAY,AWAY,11.74,1.89
+B,47,Senegal,Netherlands,stepfun,AWAY,AWAY,AWAY,AWAY,7.99,7.66
+B,48,Qatar,Ecuador,minimax,AWAY,AWAY,SKIP,SKIP,2.42,8.1
+B,48,Qatar,Ecuador,deepseek,AWAY,AWAY,AWAY,AWAY,7.27,4.77
+B,48,Qatar,Ecuador,zhipu,AWAY,AWAY,AWAY,AWAY,6.81,10.81
+B,48,Qatar,Ecuador,moonshot,AWAY,AWAY,AWAY,AWAY,1.84,1.96
+B,49,Argentina,France,minimax,HOME,HOME,HOME,SKIP,1.94,1.86
+B,49,Argentina,France,deepseek,HOME,HOME,DRAW,DRAW,6.74,8.67
+B,49,Argentina,France,moonshot,HOME,HOME,HOME,HOME,1.54,2.09
+B,50,Croatia,Morocco,minimax,HOME,HOME,SKIP,AWAY,2.55,2.73
+B,50,Croatia,Morocco,deepseek,HOME,HOME,DRAW,DRAW,11.33,11.37
+B,50,Croatia,Morocco,zhipu,HOME,HOME,HOME,HOME,14.01,13.62
+B,50,Croatia,Morocco,moonshot,HOME,HOME,DRAW,DRAW,1.65,3.58
+B,50,Croatia,Morocco,stepfun,HOME,HOME,HOME,HOME,4.96,14.86
+B,51,France,Morocco,minimax,HOME,HOME,HOME,HOME,2.3,3.62
+B,51,France,Morocco,deepseek,HOME,HOME,HOME,HOME,6.38,3.98
+B,51,France,Morocco,zhipu,HOME,HOME,HOME,HOME,11.02,14.78
+B,51,France,Morocco,moonshot,HOME,HOME,HOME,HOME,2.5,2.69
+B,52,Argentina,Croatia,minimax,HOME,HOME,HOME,HOME,2.29,2.32
+B,52,Argentina,Croatia,deepseek,HOME,HOME,HOME,HOME,7.57,9.86
+B,52,Argentina,Croatia,zhipu,HOME,HOME,HOME,HOME,14.22,11.9
+B,52,Argentina,Croatia,moonshot,HOME,HOME,HOME,HOME,1.78,3.48
+B,53,England,France,minimax,AWAY,HOME,SKIP,AWAY,2.37,1.64
+B,53,England,France,deepseek,AWAY,HOME,DRAW,DRAW,8.38,10.13
+B,53,England,France,moonshot,AWAY,HOME,HOME,HOME,2.53,1.65
+B,54,Morocco,Portugal,minimax,HOME,AWAY,AWAY,AWAY,2.77,1.8
+B,54,Morocco,Portugal,deepseek,HOME,AWAY,AWAY,AWAY,10.14,9.08
+B,54,Morocco,Portugal,zhipu,HOME,AWAY,AWAY,DRAW,20.42,15.57
+B,54,Morocco,Portugal,moonshot,HOME,AWAY,AWAY,AWAY,2.09,1.74
+B,55,Croatia,Brazil,minimax,HOME,DRAW,AWAY,AWAY,2.74,2.11
+B,55,Croatia,Brazil,deepseek,HOME,DRAW,DRAW,DRAW,7.66,8.64
+B,55,Croatia,Brazil,zhipu,HOME,DRAW,DRAW,DRAW,11.08,9.02
+B,55,Croatia,Brazil,moonshot,HOME,DRAW,AWAY,AWAY,1.4,2.22
+B,55,Croatia,Brazil,stepfun,HOME,DRAW,AWAY,AWAY,7.82,9.98
+B,56,Netherlands,Argentina,minimax,AWAY,AWAY,AWAY,AWAY,2.29,2.23
+B,56,Netherlands,Argentina,deepseek,AWAY,AWAY,AWAY,AWAY,6.79,5.61
+B,56,Netherlands,Argentina,moonshot,AWAY,AWAY,AWAY,AWAY,2.5,1.84
+B,57,Morocco,Spain,minimax,HOME,AWAY,AWAY,AWAY,3.38,1.67
+B,57,Morocco,Spain,deepseek,HOME,AWAY,AWAY,AWAY,8.85,6.01
+B,57,Morocco,Spain,zhipu,HOME,AWAY,DRAW,DRAW,17.18,9.96
+B,57,Morocco,Spain,moonshot,HOME,AWAY,AWAY,AWAY,1.99,3.07
+B,58,Portugal,Switzerland,minimax,HOME,HOME,HOME,SKIP,2.65,11.1
+B,58,Portugal,Switzerland,deepseek,HOME,HOME,HOME,HOME,8.74,5.35
+B,58,Portugal,Switzerland,zhipu,HOME,HOME,HOME,HOME,7.9,18.53
+B,58,Portugal,Switzerland,moonshot,HOME,HOME,HOME,HOME,1.53,1.72
+B,59,Brazil,South Korea,minimax,HOME,,HOME,HOME,1.98,4.41
+B,59,Brazil,South Korea,deepseek,HOME,,SKIP,SKIP,5.75,14.94
+B,59,Brazil,South Korea,zhipu,HOME,,HOME,HOME,18.52,26.51
+B,59,Brazil,South Korea,moonshot,HOME,,HOME,HOME,2.37,2.04
+B,59,Brazil,South Korea,stepfun,HOME,,HOME,SKIP,5.77,10.29
+B,60,Japan,Croatia,minimax,AWAY,AWAY,AWAY,AWAY,2.88,1.75
+B,60,Japan,Croatia,moonshot,AWAY,AWAY,AWAY,AWAY,1.82,1.78
+B,61,England,Senegal,minimax,HOME,HOME,HOME,HOME,2.34,2.06
+B,61,England,Senegal,deepseek,HOME,HOME,HOME,HOME,6.85,6.48
+B,61,England,Senegal,zhipu,HOME,HOME,HOME,HOME,14.65,10.65
+B,61,England,Senegal,moonshot,HOME,HOME,HOME,HOME,1.47,1.89
+B,62,France,Poland,minimax,HOME,HOME,HOME,HOME,3.46,2.31
+B,62,France,Poland,deepseek,HOME,HOME,HOME,HOME,6.51,8.93
+B,62,France,Poland,zhipu,HOME,HOME,HOME,HOME,12.71,10.6
+B,62,France,Poland,moonshot,HOME,HOME,HOME,HOME,1.74,4.85
+B,62,France,Poland,stepfun,HOME,HOME,HOME,HOME,7.68,7.75
+B,63,Argentina,Australia,minimax,HOME,,HOME,HOME,2.34,1.8
+B,63,Argentina,Australia,deepseek,HOME,,HOME,SKIP,6.87,6.71
+B,63,Argentina,Australia,zhipu,HOME,,HOME,HOME,12.45,41.19
+B,63,Argentina,Australia,moonshot,HOME,,HOME,HOME,1.84,1.88
+B,63,Argentina,Australia,stepfun,HOME,,HOME,SKIP,4.6,6.97
+B,64,Netherlands,USA,minimax,HOME,HOME,HOME,HOME,2.83,2.27
+B,64,Netherlands,USA,deepseek,HOME,HOME,HOME,HOME,5.46,8.86
+B,64,Netherlands,USA,zhipu,HOME,HOME,HOME,HOME,7.37,15.52
+B,64,Netherlands,USA,moonshot,HOME,HOME,HOME,HOME,1.64,2.14
+B,64,Netherlands,USA,stepfun,HOME,HOME,HOME,HOME,4.71,6.31
+C,1,Ghana,Uruguay,minimax,AWAY,AWAY,AWAY,AWAY,2.65,3.53
+C,1,Ghana,Uruguay,deepseek,AWAY,AWAY,AWAY,AWAY,6.74,6.08
+C,1,Ghana,Uruguay,zhipu,AWAY,AWAY,AWAY,AWAY,16.08,9.08
+C,1,Ghana,Uruguay,moonshot,AWAY,AWAY,AWAY,AWAY,1.58,2.07
+C,1,Ghana,Uruguay,stepfun,AWAY,AWAY,AWAY,AWAY,10.16,6.85
+C,2,South Korea,Portugal,minimax,HOME,AWAY,AWAY,AWAY,6.77,1.92
+C,2,South Korea,Portugal,deepseek,HOME,AWAY,SKIP,SKIP,8.75,4.85
+C,2,South Korea,Portugal,zhipu,HOME,AWAY,AWAY,AWAY,9.91,25.86
+C,2,South Korea,Portugal,moonshot,HOME,AWAY,AWAY,AWAY,2.74,1.85
+C,2,South Korea,Portugal,stepfun,HOME,AWAY,AWAY,AWAY,7.94,9.66
+C,3,Cameroon,Brazil,minimax,HOME,AWAY,AWAY,AWAY,9.56,2.81
+C,3,Cameroon,Brazil,deepseek,HOME,AWAY,SKIP,SKIP,11.31,5.2
+C,3,Cameroon,Brazil,zhipu,HOME,AWAY,AWAY,AWAY,29.37,19.12
+C,3,Cameroon,Brazil,moonshot,HOME,AWAY,AWAY,AWAY,1.58,1.84
+C,4,Serbia,Switzerland,minimax,AWAY,HOME,SKIP,AWAY,7.67,5.5
+C,4,Serbia,Switzerland,deepseek,AWAY,HOME,SKIP,SKIP,8.91,8.85
+C,4,Serbia,Switzerland,zhipu,AWAY,HOME,AWAY,AWAY,13.93,7.63
+C,4,Serbia,Switzerland,moonshot,AWAY,HOME,HOME,HOME,14.13,1.54
+C,5,Canada,Morocco,minimax,AWAY,AWAY,AWAY,AWAY,13.93,3.54
+C,5,Canada,Morocco,deepseek,AWAY,AWAY,AWAY,AWAY,3.84,4.3
+C,5,Canada,Morocco,zhipu,AWAY,AWAY,AWAY,AWAY,13.1,8.93
+C,5,Canada,Morocco,moonshot,AWAY,AWAY,AWAY,AWAY,2.16,1.93
+C,6,Croatia,Belgium,minimax,DRAW,AWAY,AWAY,AWAY,5.06,2.63
+C,6,Croatia,Belgium,deepseek,DRAW,AWAY,DRAW,DRAW,5.94,6.59
+C,6,Croatia,Belgium,zhipu,DRAW,AWAY,DRAW,DRAW,13.84,13.27
+C,6,Croatia,Belgium,moonshot,DRAW,AWAY,AWAY,AWAY,2.3,5.88
+C,6,Croatia,Belgium,stepfun,DRAW,AWAY,AWAY,AWAY,7.01,8.31
+C,7,Costa Rica,Germany,minimax,AWAY,,AWAY,AWAY,1.8,2.05
+C,7,Costa Rica,Germany,zhipu,AWAY,,AWAY,SKIP,16.81,21.95
+C,7,Costa Rica,Germany,moonshot,AWAY,,AWAY,AWAY,2.04,2.62
+C,7,Costa Rica,Germany,stepfun,AWAY,,SKIP,SKIP,6.78,6.21
+C,8,Japan,Spain,minimax,HOME,AWAY,AWAY,AWAY,1.69,7.96
+C,8,Japan,Spain,deepseek,HOME,AWAY,SKIP,SKIP,15.15,13.73
+C,8,Japan,Spain,zhipu,HOME,AWAY,AWAY,AWAY,18.27,19.11
+C,8,Japan,Spain,moonshot,HOME,AWAY,AWAY,AWAY,3.63,2.6
+C,9,Australia,Denmark,minimax,HOME,AWAY,AWAY,AWAY,4.58,3.08
+C,9,Australia,Denmark,deepseek,HOME,AWAY,SKIP,SKIP,7.49,6.34
+C,9,Australia,Denmark,moonshot,HOME,AWAY,AWAY,AWAY,1.88,2.76
+C,9,Australia,Denmark,stepfun,HOME,AWAY,AWAY,AWAY,8.82,7.17
+C,10,Tunisia,France,minimax,HOME,AWAY,AWAY,AWAY,1.89,2.41
+C,10,Tunisia,France,deepseek,HOME,AWAY,SKIP,SKIP,11.96,6.39
+C,10,Tunisia,France,zhipu,HOME,AWAY,AWAY,AWAY,23.7,15.48
+C,10,Tunisia,France,moonshot,HOME,AWAY,AWAY,AWAY,2.39,2.11
+C,11,Poland,Argentina,minimax,AWAY,AWAY,AWAY,AWAY,1.96,2.18
+C,11,Poland,Argentina,deepseek,AWAY,AWAY,SKIP,AWAY,7.12,9.64
+C,11,Poland,Argentina,zhipu,AWAY,AWAY,AWAY,AWAY,9.93,15.31
+C,11,Poland,Argentina,moonshot,AWAY,AWAY,AWAY,AWAY,1.84,2.88
+C,12,Saudi Arabia,Mexico,minimax,AWAY,AWAY,AWAY,AWAY,2.62,1.61
+C,12,Saudi Arabia,Mexico,deepseek,AWAY,AWAY,AWAY,AWAY,8.81,3.73
+C,12,Saudi Arabia,Mexico,zhipu,AWAY,AWAY,AWAY,AWAY,18.31,14.64
+C,12,Saudi Arabia,Mexico,moonshot,AWAY,AWAY,AWAY,AWAY,2.56,1.95
+C,13,Iran,USA,minimax,AWAY,AWAY,AWAY,AWAY,3.59,1.93
+C,13,Iran,USA,deepseek,AWAY,AWAY,SKIP,SKIP,17.71,6.16
+C,13,Iran,USA,moonshot,AWAY,AWAY,AWAY,AWAY,2.02,1.72
+C,13,Iran,USA,stepfun,AWAY,AWAY,AWAY,AWAY,6.1,7.46
+C,14,Wales,England,minimax,AWAY,AWAY,AWAY,AWAY,8.78,2.6
+C,14,Wales,England,deepseek,AWAY,AWAY,AWAY,AWAY,8.23,4.16
+C,14,Wales,England,zhipu,AWAY,AWAY,AWAY,AWAY,11.56,19.2
+C,14,Wales,England,moonshot,AWAY,AWAY,AWAY,AWAY,1.95,1.33
+C,14,Wales,England,stepfun,AWAY,AWAY,AWAY,AWAY,5.96,7.37
+C,15,Ecuador,Senegal,minimax,AWAY,HOME,SKIP,SKIP,5.92,2.41
+C,15,Ecuador,Senegal,deepseek,AWAY,HOME,SKIP,SKIP,15.92,10.49
+C,15,Ecuador,Senegal,zhipu,AWAY,HOME,HOME,AWAY,15.07,16.99
+C,15,Ecuador,Senegal,moonshot,AWAY,HOME,HOME,HOME,1.59,1.71
+C,15,Ecuador,Senegal,stepfun,AWAY,HOME,HOME,HOME,8.81,8.98
+C,16,Netherlands,Qatar,minimax,HOME,,HOME,HOME,3.57,3.87
+C,16,Netherlands,Qatar,deepseek,HOME,,HOME,SKIP,10.54,5.92
+C,16,Netherlands,Qatar,zhipu,HOME,,HOME,HOME,7.12,10.0
+C,16,Netherlands,Qatar,moonshot,HOME,,HOME,HOME,1.86,2.32
+C,17,Portugal,Uruguay,minimax,HOME,HOME,SKIP,HOME,2.19,2.69
+C,17,Portugal,Uruguay,deepseek,HOME,HOME,HOME,HOME,12.57,5.46
+C,17,Portugal,Uruguay,zhipu,HOME,HOME,HOME,HOME,8.14,6.14
+C,17,Portugal,Uruguay,moonshot,HOME,HOME,HOME,HOME,1.99,1.88
+C,18,South Korea,Ghana,minimax,AWAY,HOME,SKIP,SKIP,1.94,4.09
+C,18,South Korea,Ghana,deepseek,AWAY,HOME,SKIP,SKIP,8.2,3.37
+C,18,South Korea,Ghana,zhipu,AWAY,HOME,HOME,SKIP,12.89,14.95
+C,18,South Korea,Ghana,moonshot,AWAY,HOME,HOME,HOME,2.12,1.69
+C,18,South Korea,Ghana,stepfun,AWAY,HOME,SKIP,SKIP,4.48,5.25
+C,19,Brazil,Switzerland,minimax,HOME,HOME,HOME,HOME,6.68,2.15
+C,19,Brazil,Switzerland,deepseek,HOME,HOME,HOME,HOME,6.63,5.02
+C,19,Brazil,Switzerland,zhipu,HOME,HOME,HOME,HOME,13.84,19.36
+C,19,Brazil,Switzerland,moonshot,HOME,HOME,HOME,HOME,1.44,1.89
+C,20,Cameroon,Serbia,minimax,DRAW,DRAW,AWAY,AWAY,1.99,1.9
+C,20,Cameroon,Serbia,deepseek,DRAW,DRAW,SKIP,AWAY,8.29,5.0
+C,20,Cameroon,Serbia,zhipu,DRAW,DRAW,DRAW,DRAW,11.42,23.51
+C,20,Cameroon,Serbia,moonshot,DRAW,DRAW,AWAY,AWAY,1.53,1.64
+C,21,Belgium,Morocco,minimax,AWAY,DRAW,HOME,HOME,4.03,1.48
+C,21,Belgium,Morocco,deepseek,AWAY,DRAW,SKIP,SKIP,5.85,5.19
+C,21,Belgium,Morocco,zhipu,AWAY,DRAW,DRAW,DRAW,21.83,13.91
+C,21,Belgium,Morocco,moonshot,AWAY,DRAW,HOME,HOME,1.38,1.84
+C,22,Croatia,Canada,minimax,HOME,HOME,HOME,HOME,2.39,2.45
+C,22,Croatia,Canada,deepseek,HOME,HOME,HOME,HOME,8.06,7.88
+C,22,Croatia,Canada,zhipu,HOME,HOME,HOME,HOME,8.39,18.72
+C,22,Croatia,Canada,moonshot,HOME,HOME,HOME,HOME,1.59,1.95
+C,22,Croatia,Canada,stepfun,HOME,HOME,HOME,HOME,6.26,7.24
+C,23,Japan,Costa Rica,minimax,AWAY,HOME,HOME,HOME,2.47,2.63
+C,23,Japan,Costa Rica,deepseek,AWAY,HOME,HOME,HOME,9.09,3.26
+C,23,Japan,Costa Rica,moonshot,AWAY,HOME,HOME,HOME,1.9,1.93
+C,23,Japan,Costa Rica,stepfun,AWAY,HOME,HOME,HOME,6.67,9.16
+C,24,Spain,Germany,minimax,DRAW,HOME,SKIP,SKIP,4.26,2.23
+C,24,Spain,Germany,deepseek,DRAW,HOME,SKIP,SKIP,9.61,5.45
+C,24,Spain,Germany,moonshot,DRAW,HOME,DRAW,DRAW,3.03,2.25
+C,25,France,Denmark,minimax,HOME,HOME,HOME,HOME,3.35,11.71
+C,25,France,Denmark,deepseek,HOME,HOME,HOME,HOME,9.92,5.35
+C,25,France,Denmark,zhipu,HOME,HOME,HOME,HOME,20.21,9.79
+C,25,France,Denmark,moonshot,HOME,HOME,HOME,HOME,1.84,1.98
+C,25,France,Denmark,stepfun,HOME,HOME,HOME,HOME,7.12,7.65
+C,26,Tunisia,Australia,minimax,AWAY,HOME,SKIP,SKIP,2.6,1.72
+C,26,Tunisia,Australia,deepseek,AWAY,HOME,SKIP,SKIP,6.79,6.35
+C,26,Tunisia,Australia,zhipu,AWAY,HOME,HOME,HOME,21.62,17.94
+C,26,Tunisia,Australia,moonshot,AWAY,HOME,HOME,HOME,2.35,1.85
+C,26,Tunisia,Australia,stepfun,AWAY,HOME,HOME,HOME,6.66,8.41
+C,27,Argentina,Mexico,minimax,HOME,HOME,HOME,HOME,2.05,3.25
+C,27,Argentina,Mexico,deepseek,HOME,HOME,HOME,HOME,5.6,6.21
+C,27,Argentina,Mexico,zhipu,HOME,HOME,HOME,HOME,13.19,7.9
+C,27,Argentina,Mexico,moonshot,HOME,HOME,HOME,HOME,8.02,1.94
+C,27,Argentina,Mexico,stepfun,HOME,HOME,HOME,HOME,5.0,7.99
+C,28,Poland,Saudi Arabia,minimax,HOME,HOME,HOME,HOME,11.04,2.41
+C,28,Poland,Saudi Arabia,deepseek,HOME,HOME,HOME,HOME,8.3,5.58
+C,28,Poland,Saudi Arabia,zhipu,HOME,HOME,HOME,HOME,21.92,12.29
+C,28,Poland,Saudi Arabia,moonshot,HOME,HOME,HOME,HOME,2.34,1.55
+C,28,Poland,Saudi Arabia,stepfun,HOME,HOME,HOME,HOME,8.89,8.38
+C,29,England,USA,minimax,DRAW,HOME,HOME,HOME,9.87,2.42
+C,29,England,USA,deepseek,DRAW,HOME,HOME,HOME,5.02,5.16
+C,29,England,USA,zhipu,DRAW,HOME,HOME,HOME,11.97,7.31
+C,29,England,USA,moonshot,DRAW,HOME,HOME,HOME,3.9,1.8
+C,29,England,USA,stepfun,DRAW,HOME,HOME,HOME,6.19,6.65
+C,30,Wales,Iran,minimax,AWAY,HOME,DRAW,DRAW,3.97,2.68
+C,30,Wales,Iran,deepseek,AWAY,HOME,HOME,HOME,7.35,6.67
+C,30,Wales,Iran,zhipu,AWAY,HOME,HOME,HOME,12.32,17.95
+C,30,Wales,Iran,moonshot,AWAY,HOME,HOME,HOME,1.94,1.5
+C,30,Wales,Iran,stepfun,AWAY,HOME,SKIP,SKIP,5.66,4.75
+C,31,Netherlands,Ecuador,minimax,DRAW,HOME,HOME,HOME,5.7,3.69
+C,31,Netherlands,Ecuador,deepseek,DRAW,HOME,HOME,HOME,5.46,5.55
+C,31,Netherlands,Ecuador,zhipu,DRAW,HOME,HOME,HOME,5.08,13.59
+C,31,Netherlands,Ecuador,moonshot,DRAW,HOME,HOME,HOME,1.67,1.65
+C,31,Netherlands,Ecuador,stepfun,DRAW,HOME,HOME,HOME,5.51,10.19
+C,32,Qatar,Senegal,minimax,AWAY,AWAY,AWAY,AWAY,2.66,1.56
+C,32,Qatar,Senegal,deepseek,AWAY,AWAY,AWAY,AWAY,7.03,4.15
+C,32,Qatar,Senegal,zhipu,AWAY,AWAY,AWAY,AWAY,17.7,21.17
+C,32,Qatar,Senegal,moonshot,AWAY,AWAY,AWAY,AWAY,1.73,1.84
+C,32,Qatar,Senegal,stepfun,AWAY,AWAY,AWAY,AWAY,5.6,7.45
+C,33,Portugal,Ghana,minimax,HOME,,HOME,HOME,1.41,1.66
+C,33,Portugal,Ghana,deepseek,HOME,,HOME,SKIP,3.96,8.56
+C,33,Portugal,Ghana,zhipu,HOME,,HOME,HOME,11.77,14.36
+C,33,Portugal,Ghana,moonshot,HOME,,HOME,HOME,1.6,1.74
+C,34,Uruguay,South Korea,minimax,DRAW,HOME,HOME,HOME,2.08,3.05
+C,34,Uruguay,South Korea,deepseek,DRAW,HOME,HOME,HOME,6.5,5.06
+C,34,Uruguay,South Korea,zhipu,DRAW,HOME,HOME,HOME,12.27,10.87
+C,34,Uruguay,South Korea,moonshot,DRAW,HOME,HOME,HOME,1.46,1.52
+C,34,Uruguay,South Korea,stepfun,DRAW,HOME,HOME,HOME,5.51,19.05
+C,35,Brazil,Serbia,minimax,HOME,HOME,HOME,HOME,1.62,3.93
+C,35,Brazil,Serbia,deepseek,HOME,HOME,HOME,HOME,5.98,4.94
+C,35,Brazil,Serbia,zhipu,HOME,HOME,HOME,HOME,10.22,22.88
+C,35,Brazil,Serbia,moonshot,HOME,HOME,HOME,HOME,2.19,1.59
+C,35,Brazil,Serbia,stepfun,HOME,HOME,HOME,HOME,7.7,8.4
+C,36,Switzerland,Cameroon,minimax,HOME,HOME,HOME,HOME,4.73,2.23
+C,36,Switzerland,Cameroon,deepseek,HOME,HOME,HOME,HOME,6.38,4.3
+C,36,Switzerland,Cameroon,zhipu,HOME,HOME,HOME,HOME,8.98,14.76
+C,36,Switzerland,Cameroon,moonshot,HOME,HOME,HOME,HOME,1.81,1.73
+C,37,Belgium,Canada,minimax,HOME,HOME,HOME,HOME,2.65,4.0
+C,37,Belgium,Canada,deepseek,HOME,HOME,HOME,HOME,3.74,6.39
+C,37,Belgium,Canada,zhipu,HOME,HOME,HOME,HOME,8.96,19.74
+C,37,Belgium,Canada,moonshot,HOME,HOME,HOME,HOME,2.11,1.62
+C,38,Morocco,Croatia,minimax,DRAW,AWAY,SKIP,AWAY,1.8,2.46
+C,38,Morocco,Croatia,deepseek,DRAW,AWAY,AWAY,AWAY,4.94,4.54
+C,38,Morocco,Croatia,zhipu,DRAW,AWAY,AWAY,DRAW,22.16,10.87
+C,38,Morocco,Croatia,moonshot,DRAW,AWAY,AWAY,AWAY,1.55,1.77
+C,38,Morocco,Croatia,stepfun,DRAW,AWAY,AWAY,AWAY,5.36,8.22
+C,39,Germany,Japan,minimax,AWAY,HOME,HOME,HOME,2.1,2.59
+C,39,Germany,Japan,deepseek,AWAY,HOME,HOME,HOME,4.78,4.91
+C,39,Germany,Japan,moonshot,AWAY,HOME,HOME,HOME,2.13,1.96
+C,39,Germany,Japan,stepfun,AWAY,HOME,HOME,HOME,22.7,6.67
+C,40,Spain,Costa Rica,minimax,HOME,,HOME,HOME,14.98,4.3
+C,40,Spain,Costa Rica,deepseek,HOME,,SKIP,SKIP,6.24,7.23
+C,40,Spain,Costa Rica,zhipu,HOME,,HOME,SKIP,13.54,15.73
+C,40,Spain,Costa Rica,moonshot,HOME,,HOME,HOME,1.52,1.65
+C,40,Spain,Costa Rica,stepfun,HOME,,SKIP,SKIP,5.21,5.69
+C,41,Denmark,Tunisia,minimax,DRAW,HOME,HOME,HOME,1.82,3.75
+C,41,Denmark,Tunisia,deepseek,DRAW,HOME,HOME,HOME,4.81,5.02
+C,41,Denmark,Tunisia,zhipu,DRAW,HOME,HOME,HOME,9.91,14.67
+C,41,Denmark,Tunisia,moonshot,DRAW,HOME,HOME,HOME,1.44,1.67
+C,41,Denmark,Tunisia,stepfun,DRAW,HOME,HOME,HOME,6.74,7.44
+C,42,France,Australia,minimax,HOME,,HOME,HOME,2.19,2.14
+C,42,France,Australia,deepseek,HOME,,SKIP,SKIP,4.6,7.25
+C,42,France,Australia,zhipu,HOME,,HOME,HOME,11.95,19.89
+C,42,France,Australia,moonshot,HOME,,HOME,HOME,1.74,1.55
+C,42,France,Australia,stepfun,HOME,,HOME,HOME,7.02,12.98
+C,43,Argentina,Saudi Arabia,minimax,AWAY,,HOME,HOME,1.92,2.84
+C,43,Argentina,Saudi Arabia,deepseek,AWAY,,SKIP,SKIP,10.5,4.66
+C,43,Argentina,Saudi Arabia,zhipu,AWAY,,HOME,SKIP,24.52,7.91
+C,43,Argentina,Saudi Arabia,moonshot,AWAY,,HOME,HOME,1.53,1.83
+C,43,Argentina,Saudi Arabia,stepfun,AWAY,,HOME,SKIP,7.97,6.9
+C,44,Mexico,Poland,minimax,DRAW,HOME,SKIP,SKIP,3.22,2.32
+C,44,Mexico,Poland,zhipu,DRAW,HOME,HOME,DRAW,12.94,13.13
+C,44,Mexico,Poland,moonshot,DRAW,HOME,HOME,HOME,2.13,1.5
+C,45,England,Iran,minimax,HOME,HOME,HOME,HOME,2.23,1.57
+C,45,England,Iran,deepseek,HOME,HOME,HOME,HOME,9.95,6.57
+C,45,England,Iran,moonshot,HOME,HOME,HOME,HOME,1.64,1.65
+C,45,England,Iran,stepfun,HOME,HOME,HOME,HOME,4.81,8.22
+C,46,USA,Wales,minimax,DRAW,DRAW,HOME,HOME,4.26,1.56
+C,46,USA,Wales,deepseek,DRAW,DRAW,SKIP,SKIP,5.62,5.42
+C,46,USA,Wales,zhipu,DRAW,DRAW,DRAW,DRAW,11.01,8.4
+C,46,USA,Wales,moonshot,DRAW,DRAW,HOME,HOME,1.63,1.44
+C,46,USA,Wales,stepfun,DRAW,DRAW,HOME,HOME,5.31,4.49
+C,47,Senegal,Netherlands,minimax,AWAY,AWAY,AWAY,AWAY,2.31,1.87
+C,47,Senegal,Netherlands,deepseek,AWAY,AWAY,AWAY,AWAY,7.16,5.38
+C,47,Senegal,Netherlands,zhipu,AWAY,AWAY,AWAY,AWAY,7.9,7.76
+C,47,Senegal,Netherlands,moonshot,AWAY,AWAY,AWAY,AWAY,1.39,1.54
+C,47,Senegal,Netherlands,stepfun,AWAY,AWAY,AWAY,AWAY,7.05,7.82
+C,48,Qatar,Ecuador,minimax,AWAY,AWAY,SKIP,SKIP,3.17,2.26
+C,48,Qatar,Ecuador,deepseek,AWAY,AWAY,AWAY,AWAY,11.26,7.43
+C,48,Qatar,Ecuador,zhipu,AWAY,AWAY,AWAY,AWAY,6.51,10.69
+C,48,Qatar,Ecuador,moonshot,AWAY,AWAY,AWAY,AWAY,1.58,1.65
+C,48,Qatar,Ecuador,stepfun,AWAY,AWAY,AWAY,AWAY,4.87,11.87
+C,49,Argentina,France,minimax,HOME,HOME,SKIP,SKIP,1.89,3.61
+C,49,Argentina,France,deepseek,HOME,HOME,SKIP,SKIP,13.22,6.41
+C,49,Argentina,France,zhipu,HOME,HOME,HOME,HOME,7.54,10.04
+C,49,Argentina,France,moonshot,HOME,HOME,HOME,HOME,1.73,1.76
+C,50,Croatia,Morocco,minimax,HOME,HOME,SKIP,SKIP,1.53,2.07
+C,50,Croatia,Morocco,deepseek,HOME,HOME,HOME,HOME,7.87,5.55
+C,50,Croatia,Morocco,zhipu,HOME,HOME,HOME,HOME,10.84,12.11
+C,50,Croatia,Morocco,moonshot,HOME,HOME,HOME,HOME,1.54,1.59
+C,50,Croatia,Morocco,stepfun,HOME,HOME,HOME,HOME,6.32,5.83
+C,51,France,Morocco,minimax,HOME,HOME,HOME,HOME,1.8,4.75
+C,51,France,Morocco,deepseek,HOME,HOME,HOME,HOME,10.65,9.69
+C,51,France,Morocco,zhipu,HOME,HOME,HOME,HOME,7.68,6.76
+C,51,France,Morocco,moonshot,HOME,HOME,HOME,HOME,1.52,2.35
+C,51,France,Morocco,stepfun,HOME,HOME,HOME,HOME,5.86,4.96
+C,52,Argentina,Croatia,minimax,HOME,HOME,HOME,HOME,2.0,1.92
+C,52,Argentina,Croatia,deepseek,HOME,HOME,HOME,HOME,8.6,6.04
+C,52,Argentina,Croatia,moonshot,HOME,HOME,HOME,HOME,1.68,3.94
+C,53,England,France,minimax,AWAY,AWAY,SKIP,AWAY,1.8,2.09
+C,53,England,France,deepseek,AWAY,AWAY,AWAY,AWAY,8.53,8.86
+C,53,England,France,zhipu,AWAY,AWAY,AWAY,AWAY,9.59,6.88
+C,53,England,France,moonshot,AWAY,AWAY,AWAY,AWAY,1.56,1.94
+C,53,England,France,stepfun,AWAY,AWAY,AWAY,AWAY,6.65,6.26
+C,54,Morocco,Portugal,minimax,HOME,AWAY,AWAY,AWAY,2.98,2.15
+C,54,Morocco,Portugal,deepseek,HOME,AWAY,AWAY,AWAY,7.25,5.96
+C,54,Morocco,Portugal,zhipu,HOME,AWAY,AWAY,AWAY,16.26,10.07
+C,54,Morocco,Portugal,moonshot,HOME,AWAY,AWAY,AWAY,1.56,1.98
+C,55,Croatia,Brazil,minimax,HOME,DRAW,AWAY,AWAY,2.1,3.74
+C,55,Croatia,Brazil,deepseek,HOME,DRAW,AWAY,AWAY,8.34,11.37
+C,55,Croatia,Brazil,zhipu,HOME,DRAW,DRAW,DRAW,13.57,10.65
+C,55,Croatia,Brazil,moonshot,HOME,DRAW,AWAY,AWAY,2.81,1.92
+C,56,Netherlands,Argentina,minimax,AWAY,AWAY,AWAY,AWAY,1.82,2.01
+C,56,Netherlands,Argentina,deepseek,AWAY,AWAY,SKIP,AWAY,8.11,6.77
+C,56,Netherlands,Argentina,moonshot,AWAY,AWAY,AWAY,AWAY,2.08,1.54
+C,56,Netherlands,Argentina,stepfun,AWAY,AWAY,AWAY,AWAY,5.49,9.01
+C,57,Morocco,Spain,minimax,HOME,DRAW,AWAY,AWAY,1.61,2.18
+C,57,Morocco,Spain,deepseek,HOME,DRAW,AWAY,AWAY,3.68,4.49
+C,57,Morocco,Spain,zhipu,HOME,DRAW,DRAW,DRAW,8.92,7.45
+C,57,Morocco,Spain,moonshot,HOME,DRAW,AWAY,AWAY,1.64,1.81
+C,58,Portugal,Switzerland,minimax,HOME,HOME,HOME,HOME,2.29,2.22
+C,58,Portugal,Switzerland,deepseek,HOME,HOME,HOME,HOME,5.88,5.46
+C,58,Portugal,Switzerland,zhipu,HOME,HOME,HOME,HOME,7.26,7.52
+C,58,Portugal,Switzerland,moonshot,HOME,HOME,HOME,HOME,1.45,1.58
+C,59,Brazil,South Korea,minimax,HOME,,HOME,HOME,1.63,2.77
+C,59,Brazil,South Korea,deepseek,HOME,,HOME,SKIP,9.01,4.42
+C,59,Brazil,South Korea,moonshot,HOME,,HOME,HOME,1.53,1.63
+C,59,Brazil,South Korea,stepfun,HOME,,HOME,SKIP,6.28,6.91
+C,60,Japan,Croatia,minimax,AWAY,DRAW,AWAY,AWAY,2.15,5.6
+C,60,Japan,Croatia,deepseek,AWAY,DRAW,SKIP,DRAW,10.16,6.39
+C,60,Japan,Croatia,zhipu,AWAY,DRAW,DRAW,DRAW,13.97,12.24
+C,60,Japan,Croatia,moonshot,AWAY,DRAW,AWAY,AWAY,1.94,1.64
+C,60,Japan,Croatia,stepfun,AWAY,DRAW,AWAY,AWAY,5.75,6.89
+C,61,England,Senegal,minimax,HOME,HOME,HOME,HOME,2.03,1.84
+C,61,England,Senegal,deepseek,HOME,HOME,HOME,HOME,5.34,7.45
+C,61,England,Senegal,zhipu,HOME,HOME,HOME,HOME,77.84,7.06
+C,61,England,Senegal,moonshot,HOME,HOME,HOME,HOME,1.55,1.57
+C,61,England,Senegal,stepfun,HOME,HOME,HOME,HOME,4.43,5.38
+C,62,France,Poland,minimax,HOME,HOME,HOME,HOME,2.05,4.4
+C,62,France,Poland,deepseek,HOME,HOME,HOME,HOME,5.44,7.11
+C,62,France,Poland,zhipu,HOME,HOME,HOME,HOME,6.5,7.27
+C,62,France,Poland,moonshot,HOME,HOME,HOME,HOME,1.55,1.41
+C,62,France,Poland,stepfun,HOME,HOME,HOME,HOME,7.06,7.82
+C,63,Argentina,Australia,minimax,HOME,,HOME,SKIP,1.62,2.38
+C,63,Argentina,Australia,deepseek,HOME,,HOME,SKIP,5.09,6.63
+C,63,Argentina,Australia,zhipu,HOME,,HOME,HOME,1254.49,353.04
+C,63,Argentina,Australia,moonshot,HOME,,HOME,HOME,1.69,1.44
+C,64,Netherlands,USA,minimax,HOME,HOME,HOME,HOME,1.79,2.23
+C,64,Netherlands,USA,deepseek,HOME,HOME,HOME,HOME,8.43,6.32
+C,64,Netherlands,USA,zhipu,HOME,HOME,HOME,HOME,8.83,11.05
+C,64,Netherlands,USA,moonshot,HOME,HOME,HOME,HOME,2.09,2.4
+C,64,Netherlands,USA,stepfun,HOME,HOME,HOME,HOME,8.54,7.5
