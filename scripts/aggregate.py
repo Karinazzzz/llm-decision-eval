@@ -1,4 +1,4 @@
-"""AI 预测皇马 · 从archives汇总预测，并计分出图
+"""多模型足球赛果预测评测 · 从archives汇总预测，并计分出图
 
 用法：
     python3 scripts/aggregate.py

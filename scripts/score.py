@@ -1,4 +1,4 @@
-"""AI 预测皇马 · 计分与出图
+"""多模型足球赛果预测评测 · 计分与出图
 
 用法：
     python3 scripts/score.py        # 处理最新一期
@@ -121,7 +121,7 @@ def leaderboard(events, preds):
 
 
 def write_md(events, preds, rows, problems):
-    lines = ["# AI 预测皇马 · 积分榜", "", "数据来源：本仓库的存档与赛果表。", ""]
+    lines = ["# 多模型足球赛果预测评测 · 积分榜", "", "数据来源：本仓库的存档与赛果表。", ""]
     if problems:
         lines += ["## 需要处理的问题", ""] + [f"- {x}" for x in problems] + [""]
     lines += ["## 累计积分榜（只算已有结果的场次）", ""]
@@ -198,7 +198,7 @@ def write_html(issue, events, preds, rows):
         if ev["result"]:
             res = f'<div class="res">实际结果：{e(ev["side"])}{e(ev["result"])}　{e(ev["score"])}　（右侧数字为本场 Brier 分，越低越准）</div>'
         cards.append(
-            f'<div class="card"><p class="kicker">AI 预测皇马 · {label}</p>'
+            f'<div class="card"><p class="kicker">多模型足球赛果预测评测 · {label}</p>'
             f'<h1>{e(ev["name"])}</h1><p class="sub">北京时间 {ev["kickoff"]:%m月%d日 %H:%M} 开球 · 常规时间赛果</p>'
             + "".join(body)
             + f'<div class="legend"><span><i class="w"></i>{e(ev["side"])}胜</span><span><i class="d"></i>平局</span><span><i class="l"></i>{e(ev["opp"])}胜</span></div>'
@@ -211,13 +211,13 @@ def write_html(issue, events, preds, rows):
             for i, r in enumerate(rows, 1)
         )
         cards.append(
-            f'<div class="card"><p class="kicker">AI 预测皇马 · 第 {issue} 期后</p><h1>累计积分榜</h1>'
+            f'<div class="card"><p class="kicker">多模型足球赛果预测评测 · 第 {issue} 期后</p><h1>累计积分榜</h1>'
             '<p class="sub">平均 Brier 分越低越准</p><table><tr><th>排名</th><th>预测者</th><th>平均 Brier</th><th>方向猜中</th><th>比分猜中</th></tr>'
             + trs
             + f'<tr class="ref"><td></td><td>参照：各猜 1/3</td><td class="num">{UNIFORM:.3f}</td><td></td><td></td></tr></table>'
             '<p class="foot">Brier 分 = 三个结果上（预测概率 − 实际）² 之和，范围 0–2。只评估判断准确度，不构成任何投注建议。</p></div>'
         )
-    doc = f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>AI 预测皇马 {label}</title><style>{CSS}</style></head><body>{"".join(cards)}</body></html>'
+    doc = f'<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>多模型足球赛果预测评测 {label}</title><style>{CSS}</style></head><body>{"".join(cards)}</body></html>'
     path = os.path.join(OUT, f"第{issue:02d}期卡片.html")
     with open(path, "w", encoding="utf-8") as f:
         f.write(doc)

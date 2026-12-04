@@ -1,4 +1,4 @@
-"""AI 预测皇马 · 对照组对比
+"""多模型足球赛果预测评测 · 对照组对比
 
 用法：
     python3 scripts/compare.py
