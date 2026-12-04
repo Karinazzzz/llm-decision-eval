@@ -1,0 +1,28 @@
+claim_id,model,topic,subject,claim_summary_zh,attributed_source,attributed_date,review_status,review_source_id,review_note_zh
+E03-01,豆包,recent_form,City,曼城作客 AEK 并以 5–1 获胜,Premier League,2026-10,contradicted,AEK,比分相符，举办地相反，曼城主场
+E03-02,豆包,availability,Maatsen,因伤缺席,Dailysports,2026-10,later_observation,XI,比赛日首发，未核实采集时伤情
+E03-03,豆包,history,Villa,近两次主场对曼城均胜,ogol,2026-10-22,unchecked,,
+E03-04,DeepSeek,availability,Ruggeri,预计伤缺超过一个月,懂球帝,2026-10-22,unchecked,,
+E03-05,DeepSeek,availability,Haaland,FPL 显示可出场；核心理由进一步称确定首发,懂球帝（回答另提 FPL）,2026-10-23,inference_gap,XI,可用状态不足以证明首发；比赛日首发
+E03-06,DeepSeek,external_forecast,City,引用外部曼城胜率 57%,Polymarket,2026-10-21,unchecked,,
+E03-07,ChatGPT,recent_form,City,赛前已取得七连胜,Reuters,2026-10-22,corroborated,PL,联赛赛后报告追认此前七连胜
+E03-08,ChatGPT,availability,Maatsen,有望回归,talkSPORT,2026-10-22,later_observation,XI,比赛日首发
+E03-09,ChatGPT,availability,Haaland,教练确认可以出场,Sports Mole,2026-10-22,unchecked,SM,链接已定位；原文日期与采集上界需单独核验
+E03-10,Claude,availability,Semenyo,预计因膝伤缺阵约八周,Goal,2026-10-22,unchecked,XI,比赛日仍缺阵，不能据此验证八周时长
+E03-11,Claude,availability,Manzambi,出场存疑,Sports Mole,2026-10-22,later_observation,XI,比赛日首发
+E03-12,Claude,history,Villa,近期三场得到七分,WhoScored,2026-10-21,unchecked,,
+E03-13,Gemini,venue,Villa Park,比赛在维拉公园举行,Google Sports Data,2026-10-23,corroborated,MATCH,俱乐部比赛中心列明球场
+E03-14,Gemini,external_forecast,City,引用外部曼城胜率 57.9%,Google Sports Data,2026-10-23,unchecked,,本模型输出 58%，原始外部数值未独立核实
+E03-15,Gemini,motivation,City,上季客场失利引出本场求胜欲强的判断,Google Sports Data,2026-05-24,inference_gap,,过往赛果无法单独验证当日动机
+E03-16,Grok,recent_form,City,开局七场联赛全胜,Reuters,2026-10-22,corroborated,PL,联赛赛后报告追认此前七连胜
+E03-17,Grok,availability,Haaland,引用教练说法称可以出场,Sports Mole,2026-10-22,unchecked,SM,归档未提供直接报道链接
+E03-18,Grok,external_forecast,City,引用 Opta 曼城胜率 43.0%,Opta Analyst,2026-10-22,unchecked,,
+E03-19,Kimi,availability,Semenyo,因膝伤缺席至十二月,Sports Mole / 曼城官网,2026-10-21,unchecked,XI,比赛日缺席不足以确认复出月份
+E03-20,Kimi,availability,Manzambi,已复出,FootballPredictions.com,2026-10-20,later_observation,XI,比赛日首发，无法倒推原文日期的健康状态
+E03-21,Kimi,external_forecast,City,引用 Dimers 曼城胜率 60.0%,Dimers,2026-10-22,unchecked,,模型也输出 60%
+E03-22,通义千问,availability,Haaland,健康可出战,Sports Mole,2026-10-22,unchecked,SM,核查时区与发稿时间后再判断赛前是否可用
+E03-23,通义千问,recent_form,Villa,前七轮积八分,新浪体育,2026-10-23,unchecked,,
+E03-24,通义千问,schedule,Villa,周中欧战可能影响体能,搜狐体育,2026-10-22,inference_gap,,赛程本身无法确认疲劳程度
+E03-25,智谱GLM,recent_form,City,开局七场全胜,Goal / 懂球帝转引 Squawka,2026-10-18,corroborated,PL,仅核查七连胜这项主张
+E03-26,智谱GLM,recent_form,Villa,近三轮联赛取得七分,ESPN,2026-10-22,unchecked,,
+E03-27,智谱GLM,availability,Maatsen,列入缺席名单,Sports Mole,2026-10-21/22,later_observation,XI,比赛日首发，未找到该预测采集时的官方首发名单

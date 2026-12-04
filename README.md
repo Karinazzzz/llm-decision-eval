@@ -10,6 +10,8 @@ How well do models express uncertainty, and how often do they revise a decision 
 
 *Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
+[Match intelligence audit · 27 claims from nine models](cases/e03/README.md)
+
 ## Forecast protocol
 
 Each model received the same [prompt](prompts/提示词.md) in a fresh conversation and supplied three probabilities and an exact score. Outcomes are defined from the perspective of the team named in the prompt. The analysis retains the first eligible response per model and fixture: its recorded time must precede kickoff, and its probabilities must be nonnegative and sum to 100%. Nine practice responses and one version comparison are excluded. The resulting 54 forecasts share six observed outcomes. [Archived responses](archives/) · [Fixture register](data/events.csv) · [Scored forecasts](data/predictions.csv)
