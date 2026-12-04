@@ -1,16 +1,18 @@
-# Evaluating LLM Decisions: Probabilistic Forecasts and Revisions After Peer Feedback
+# When Nine Models Agree
 
-[中文版](README.zh-CN.md) · [Match-level results](outputs/积分榜.md) · [Reproduce the analysis](#reproducibility)
+[中文版](README.zh-CN.md) · [Explore the evidence audit](cases/e03/README.md) · [Reproduce the study](#reproducibility)
 
-## Abstract
+**On five of six events, all nine language models picked the same outcome. Their unanimous pick was right three times and wrong twice.**
 
-How well do models express uncertainty, and how often do they revise a decision after seeing peer responses? Nine language models forecast the same six football matches, yielding 54 predictions scored against archived results. Adding one match changed the Brier-score leader. In a separate historical replay, decisions changed in 11.11% of valid pairs with peer feedback and fixed prices, compared with 7.72% under a review request alone.
+How much confidence should agreement earn? This project studies the reliability of model decisions from three angles. Football provides a test setting where forecasts can be recorded before an event and scored once the outcome is known.
 
-![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
+| Question | Experiment | What the records reveal |
+| --- | --- | --- |
+| How confident were the models? | 54 probability forecasts across six events | Adding one event changed the leader by average Brier score. |
+| What evidence supported their answers? | 27 selected claims from one unanimous case | Models reached the same conclusion while disagreeing about a fact used to justify it. |
+| What happened on a second look? | Paired decisions from a separate historical replay | At fixed prices, 11.11% of valid pairs changed with peer feedback, compared with 7.72% under review alone. |
 
-*Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
-
-**Who did the models expect to play?** Doubao and GLM listed Villa defender Ian Maatsen as absent. ChatGPT allowed for his return. All three predicted the same scoreline. [Compare their forecasts with the official team sheet](cases/e03/README.md).
+The six-event sample illustrates how to examine agreement. Estimating its long-run reliability requires more events.
 
 ## Forecast protocol
 
@@ -42,6 +44,10 @@ Table 1 covers **every scored fixture**. Scores below follow the displayed team 
 | E06 | AEK Athens 2–3 Real Madrid | 68–83% | 9/9 | 0/9 |
 
 ### E03 · Scoring a shared error
+
+![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
+
+*Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
 For Grok, the forecast vector in Villa win, draw, City win order was (0.26, 0.25, 0.49). The observed vector was (1, 0, 0), giving a Brier score of (0.26 − 1)² + 0.25² + 0.49² = 0.8502.
 
