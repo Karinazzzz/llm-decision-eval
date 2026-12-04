@@ -1,10 +1,14 @@
-# Evaluating probabilistic football forecasts from language models
+# Evaluating LLM Decisions: Probabilistic Forecasts and Revisions After Peer Feedback
 
 [中文版](README.zh-CN.md) · [Match-level results](outputs/积分榜.md) · [Reproduce the analysis](#reproducibility)
 
 ## Abstract
 
-How much information does a win–draw–loss forecast retain when its most likely outcome is wrong? This exploratory study scores nine language models on the same six fixtures using probabilities recorded before kickoff. Mean multiclass Brier scores ranged from 0.465 to 0.553, compared with 0.667 for a uniform forecast. Adding the sixth match changed which model ranked first. A separate historical replay examines a different question: how often does a model revise its decision when asked to reconsider?
+How well do models express uncertainty, and how often do they revise a decision after seeing peer responses? Nine language models forecast the same six football matches, yielding 54 predictions scored against archived results. Adding one match changed the Brier-score leader. In a separate historical replay, decisions changed in 11.11% of valid pairs with peer feedback and fixed prices, compared with 7.72% under a review request alone.
+
+![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
+
+*Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
 ## Forecast protocol
 
@@ -36,10 +40,6 @@ Table 1 covers **every scored fixture**. Scores below follow the displayed team 
 | E06 | AEK Athens 2–3 Real Madrid | 68–83% | 9/9 | 0/9 |
 
 ### E03 · Scoring a shared error
-
-![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
-
-*Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
 For Grok, the forecast vector in Villa win, draw, City win order was (0.26, 0.25, 0.49). The observed vector was (1, 0, 0), giving a Brier score of (0.26 − 1)² + 0.25² + 0.49² = 0.8502.
 
