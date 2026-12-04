@@ -6,7 +6,6 @@
 
 ![九个参评模型的社区拟人立绘](assets/nine-models-lineup.png)
 
-<sub>角色立绘来自 ZipZipPipe。DeepSeek 原角色为上善无形，图中采用 ZipZipPipe 的二创版本（[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)）。本项目对立绘做了缩放与编排。[各角色立绘与原帖出处](https://genderswapai.com/zh-CN/ai-gijinka/gallery)</sub>
 
 当多个 AI 给出相同答案，我们有多少理由相信它？这个项目从概率、证据和改判三个角度研究模型决策的可靠性。足球赛事提供了一个可以检验判断的场景：预测能在开赛前记录，结果揭晓后可以逐条计分。
 
@@ -98,3 +97,5 @@ python3 scripts/replay.py
 ```
 
 依次生成[逐场得分与积分榜](outputs/积分榜.md)、[版本对照](outputs/对照组.md)和[历史回放汇总](outputs/历史回放.md)。
+
+[封面说明](assets/cover-notes.md)

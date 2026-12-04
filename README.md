@@ -6,7 +6,6 @@
 
 ![The nine evaluated models portrayed by their community character designs](assets/nine-models-lineup.png)
 
-<sub>Character artwork by ZipZipPipe. Original DeepSeek character by 上善无形, adapted by ZipZipPipe ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Figures resized and arranged for this project. [Illustration sources](https://genderswapai.com/zh-CN/ai-gijinka/gallery)</sub>
 
 How much confidence should agreement earn? This project studies the reliability of model decisions from three angles. Football provides a test setting where forecasts can be recorded before an event and scored once the outcome is known.
 
@@ -98,3 +97,5 @@ python3 scripts/replay.py
 ```
 
 The scripts use the Python standard library and archived records. They rebuild the [forecast results](outputs/积分榜.md), [version comparison](outputs/对照组.md) and [historical replay summary](outputs/历史回放.md) without calling a model API.
+
+[Cover artwork](assets/cover-notes.md)
