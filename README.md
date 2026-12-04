@@ -4,6 +4,8 @@
 
 **On five of six events, all nine language models picked the same outcome. Their unanimous pick was right three times and wrong twice.**
 
+![Concept illustration: an AI researcher examines nine matching decisions with different evidence patterns](assets/consensus-cover.jpg)
+
 How much confidence should agreement earn? This project studies the reliability of model decisions from three angles. Football provides a test setting where forecasts can be recorded before an event and scored once the outcome is known.
 
 | Question | Experiment | What the records reveal |
