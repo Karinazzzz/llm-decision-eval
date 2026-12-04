@@ -4,7 +4,9 @@
 
 **On five of six events, all nine language models picked the same outcome. Their unanimous pick was right three times and wrong twice.**
 
-![Concept illustration: an AI researcher examines nine matching decisions with different evidence patterns](assets/consensus-cover.jpg)
+![The nine evaluated models portrayed by their community character designs](assets/nine-models-lineup.png)
+
+<sub>Character artwork by ZipZipPipe. Original DeepSeek character by 上善无形, adapted by ZipZipPipe ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Figures resized and arranged for this project. [Illustration sources](https://genderswapai.com/zh-CN/ai-gijinka/gallery)</sub>
 
 How much confidence should agreement earn? This project studies the reliability of model decisions from three angles. Football provides a test setting where forecasts can be recorded before an event and scored once the outcome is known.
 
