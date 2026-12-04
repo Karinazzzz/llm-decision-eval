@@ -10,7 +10,7 @@ How much information does a win–draw–loss forecast retain when its most like
 
 Each model received the same [prompt](prompts/提示词.md) in a fresh conversation and supplied three probabilities and an exact score. Outcomes are defined from the perspective of the team named in the prompt. The analysis retains the first eligible response per model and fixture: its recorded time must precede kickoff, and its probabilities must be nonnegative and sum to 100%. Nine practice responses and one version comparison are excluded. The resulting 54 forecasts share six observed outcomes. [Archived responses](archives/) · [Fixture register](data/events.csv) · [Scored forecasts](data/predictions.csv)
 
-For each match, the **Brier score** sums the squared differences between the forecast probabilities and the observed outcome indicators across win, draw and loss. Scores range from 0 to 2, with lower values indicating smaller probability errors. Each fixture receives equal weight in the model average. Outcome accuracy counts the most probable outcome, while exact-score accuracy counts matches where both goal totals were correct.
+For each match, the **Brier score** sums the squared differences between the forecast probabilities and the observed outcome indicators across win, draw and loss. Scores range from 0 to 2, with lower values indicating smaller probability errors. Each fixture receives equal weight in the model average. Outcome accuracy counts the most probable outcome (ties resolved in win, draw, loss order), while exact-score accuracy counts matches where both goal totals were correct.
 
 ## Results
 
@@ -22,9 +22,38 @@ For each match, the **Brier score** sums the squared differences between the for
 
 DeepSeek led after five fixtures. The sixth moved GLM into first place. The full table reports all nine models and the underlying forecasts for each match. [Full results](outputs/积分榜.md)
 
+## Match-level evidence
+
+Table 1 covers **every scored fixture**. Scores below follow the displayed team order. The probability range is the lowest and highest probability assigned to the recorded outcome across nine models. The last two columns count models. [Prediction records](data/predictions.csv) · [Recorded outcomes](data/events.csv)
+
+| ID | Fixture and archived score | Probability of observed outcome | Correct outcome | Exact score |
+| --- | --- | ---: | ---: | ---: |
+| E01 | Real Madrid 4–1 Leipzig | 62–75% | 9/9 | 0/9 |
+| E02 | Barcelona 1–2 Real Madrid | 23–31% | 0/9 | 0/9 |
+| E03 | Aston Villa 2–1 Manchester City | 18–26% | 0/9 | 0/9 |
+| E04 | Napoli 3–3 Roma | 25–38% | 2/9 | 0/9 |
+| E05 | Freiburg 1–3 Bayern Munich | 40–71% | 9/9 | 5/9 |
+| E06 | AEK Athens 2–3 Real Madrid | 68–83% | 9/9 | 0/9 |
+
+### E03 · Scoring a shared error
+
 ![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
 
 *Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
+
+For Grok, the forecast vector in Villa win, draw, City win order was (0.26, 0.25, 0.49). The observed vector was (1, 0, 0), giving a Brier score of (0.26 − 1)² + 0.25² + 0.49² = 0.8502.
+
+### E04 · A predicted scoreline and its implied outcome
+
+DeepSeek predicted 1–1 but assigned 34%, 32% and 34% to a Napoli win, draw and loss. Its scoreline implied a draw, while the protocol counted a win after resolving the probability tie. GLM also predicted 1–1 and assigned 38% to a draw, its most likely outcome. The archived 3–3 result gave GLM an outcome hit. Both missed the exact scoreline.
+
+### E05 and E06 · Agreement on the winner
+
+All nine models picked Bayern against Freiburg, and five also predicted the recorded 1–3 scoreline. All nine picked Real Madrid against AEK Athens, yet none predicted the recorded 2–3 scoreline. Outcome accuracy alone assigns identical marks to the two fixtures.
+
+### E02 · Sensitivity to model configuration
+
+Across two Qwen configurations, the probability of a Real Madrid win rose from 27% to 30% and the Brier score fell from 0.808 to 0.755. Both favored Barcelona. The second response is excluded from the rankings. Version and inference mode changed together, so this single pair cannot isolate either change. [Paired forecasts](outputs/对照组.md)
 
 ## Historical replay and decision revision
 
@@ -39,6 +68,8 @@ A separate batch paired first and revised decisions. A revision includes switchi
 | Peer decisions and a price change | 44/263 | 16.73% |
 
 The observed difference between the first two groups was 3.39 percentage points. The rates describe behavior among valid pairs in each condition. They do not establish that peer information caused a change or improved accuracy. [Review pairs](data/review-pairs.csv) · [Replay summary](outputs/历史回放.md)
+
+**Worked example.** In the Serbia–Switzerland replay (condition A, match 4), DeepSeek initially selected Switzerland, the recorded winner. After review it selected a draw, the majority choice. Peer decisions and the price both changed in this condition, so the record identifies the revision but leaves its cause unresolved. [Paired decision record](data/review-pairs.csv)
 
 ## Scope and limitations
 
