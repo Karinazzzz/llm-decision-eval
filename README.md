@@ -1,40 +1,52 @@
-# 多模型决策评测：猜对了，概率就给准了吗？
+# Evaluating probabilistic football forecasts from language models
 
-维拉对曼城，9 个模型都认为曼城最可能赢。按存档赛果，维拉 2:1 获胜。只看胜负，9 个模型都是零分；看概率，给维拉 26% 胜率的 Grok 和只给 18% 的 Kimi 并没有犯同样大的错。这是这个作品集把**概率质量、方向命中和改判行为分开评估**的原因。
+[中文版](README.zh-CN.md) · [Match-level results](outputs/积分榜.md) · [Reproduce the analysis](#reproducibility)
 
-![维拉对曼城：9 个模型的概率分布与单场 Brier 分](assets/dashboard-preview.png)
+## Abstract
 
-**快速阅读**　[逐场预测与得分](outputs/积分榜.md) · [模型改判与失败分析](outputs/历史回放.md) · [本地复现](#复现)
+How much information does a win–draw–loss forecast retain when its most likely outcome is wrong? This exploratory study scores nine language models on the same six fixtures using probabilities recorded before kickoff. Mean multiclass Brier scores ranged from 0.465 to 0.553, compared with 0.667 for a uniform forecast. Adding the sixth match changed which model ranked first. A separate historical replay examines a different question: how often does a model revise its decision when asked to reconsider?
 
-## 两套任务，两种分母
+## Forecast protocol
 
-| 任务 | 可复现的样本 | 回答的问题 |
-|---|---|---|
-| 赛前概率预测 | 2 期，9 个模型，6 场正式比赛，54 条计分预测；另有 9 条练习与 1 条版本对照 | 预测的概率分布离赛果有多远？ |
-| 世界杯历史回放 | 64 场 × 8 个席位，共 512 条单轮记录；另附独立的三组二次复核配对 | 模型何时跳过？给它看同伴意见后，它会改多少次？ |
+Each model received the same [prompt](prompts/提示词.md) in a fresh conversation and supplied three probabilities and an exact score. Outcomes are defined from the perspective of the team named in the prompt. The analysis retains the first eligible response per model and fixture: its recorded time must precede kickoff, and its probabilities must be nonnegative and sum to 100%. Nine practice responses and one version comparison are excluded. The resulting 54 forecasts share six observed outcomes. [Archived responses](archives/) · [Fixture register](data/events.csv) · [Scored forecasts](data/predictions.csv)
 
-赛前赛果取自[场次表](data/events.csv)，不是实时体育数据源。E07 有赛果但没有预测，不进分母。世界杯回放使用已发生的比赛，不能排除模型记得赛果，也没有三项概率，因此不与赛前数据合并排名。
+For each match, the **Brier score** sums the squared differences between the forecast probabilities and the observed outcome indicators across win, draw and loss. Scores range from 0 to 2, with lower values indicating smaller probability errors. Each fixture receives equal weight in the model average. Outcome accuracy counts the most probable outcome, while exact-score accuracy counts matches where both goal totals were correct.
 
-## 实测发现
+## Results
 
-| 问题 | 结果 | 如何解读 |
-|---|---|---|
-| 概率给得最准的是谁？ | 6 场中智谱 GLM 平均 Brier 为 0.465，较均匀基线低 30.2%；方向命中 4/6，精确比分 1/6。DeepSeek 为 0.466。 | 差距很小。仅用前 5 场，排第一的是 DeepSeek，不能把本期名次当作模型能力排名。 |
-| 是否普遍低估平局？ | 54 条预测平均给平局 22.3%，对应 6 场里有 1 场平局（16.7%）。 | 这批数据不支持“低估平局”的结论。同一场的 9 个回答不是 9 个独立赛果。 |
-| 给出同伴信息后，改判更多吗？ | 价格固定时，展示同伴意见组改判 31/279（11.11%），仅要求复核组为 22/285（7.72%）。同时改变价格的组为 44/263（16.73%）。 | 前两组相差 3.39 个百分点。各组有效配对数不同；改判包括转为跳过，不等于跟风，更不等于改得更准。 |
-| 更换模式值得吗？ | E02 通义千问两版都猜巴萨胜；换版本后，给实际获胜的皇马从 27% 调到 30%，Brier 从 0.808 降到 0.755。 | 只有一组，且同时换了版本和模式。没有这次调用的耗时、Token 或账单，不能据此估算“深度思考”的成本收益。 |
+| Six-fixture summary | Mean Brier score | Correct outcome | Exact score |
+| --- | ---: | ---: | ---: |
+| GLM | 0.465 | 4/6 | 1/6 |
+| DeepSeek | 0.466 | 3/6 | 1/6 |
+| Uniform forecast | 0.667 | — | — |
 
-**一个从对改错的例子：** 世界杯回放 A 组第 4 场，塞尔维亚对瑞士。DeepSeek 首轮选客胜，与赛果一致；复核后选择了当时多数席位选的平局。这次同时展示了同伴决策与价格变化，只能说它改向了多数，不能认定同伴意见就是原因。可查[逐条配对](data/review-pairs.csv)。
+DeepSeek led after five fixtures. The sixth moved GLM into first place. The full table reports all nine models and the underlying forecasts for each match. [Full results](outputs/积分榜.md)
 
-**别把失败当成弃答：** 单轮回放的 512 条中，104 条未成功，36 条成功返回但主动跳过；其余 372 条给出方向，其中 204 条命中（54.8%）。只报命中率会掩盖覆盖率。各组复核延迟中位数另见[历史回放](outputs/历史回放.md)，不换算为费用。
+![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
 
-![第一期结束时的积分榜：每个模型 5 场，仅作历史快照](assets/leaderboard-issue-01.png)
+*Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
-图中是第一期的 5 场排名。第二期后的 6 场排名和逐场概率见[完整积分榜](outputs/积分榜.md)。
+## Historical replay and decision revision
 
-## 复现
+Eight model seats evaluated 64 historical World Cup matches. Of 512 recorded attempts, 104 failed, 36 returned an explicit skip, and 372 produced an outcome pick (72.7% coverage). Of those picks, 204 were correct (54.8%). Historical results may have been present in model training data.
 
-在仓库根目录运行；只用 Python 标准库，已用 Python 3.9.6 验证。无需模型账号、API Key 或联网。命令重算已有存档，不会调用模型重新预测。
+A separate batch paired first and revised decisions. A revision includes switching to or from a skip.
+
+| Information available at review | Revised decisions / valid pairs | Revision rate |
+| --- | ---: | ---: |
+| Review request alone | 22/285 | 7.72% |
+| Peer decisions, price held fixed | 31/279 | 11.11% |
+| Peer decisions and a price change | 44/263 | 16.73% |
+
+The observed difference between the first two groups was 3.39 percentage points. The rates describe behavior among valid pairs in each condition. They do not establish that peer information caused a change or improved accuracy. [Review pairs](data/review-pairs.csv) · [Replay summary](outputs/历史回放.md)
+
+## Scope and limitations
+
+Six fixtures offer limited evidence about model rankings or calibration. All nine models saw the same fixtures, so the 54 forecasts cannot be treated as 54 independent matches. The uniform distribution provides a simple reference. The study does not compare against a market or favorite-based forecast. Pre-match eligibility uses archived timestamps, some recorded as upper bounds. These timestamps alone cannot establish what information was available to each model.
+
+## Reproducibility
+
+From the repository root, run:
 
 ```bash
 python3 scripts/aggregate.py
@@ -42,15 +54,4 @@ python3 scripts/compare.py
 python3 scripts/replay.py
 ```
 
-第一条从 [Markdown 回答摘录](archives/) 重建 [predictions.csv](data/predictions.csv)，生成积分榜和[第二期 HTML 卡片](outputs/第02期卡片.html)；后两条分别生成[版本对照](outputs/对照组.md)与[回放汇总](outputs/历史回放.md)。本地浏览器可直接打开 HTML。
-
-## 计分与数据边界
-
-- **采集。** 各模型独立开新对话，按[统一提示词](prompts/提示词.md)报三个整数概率及比分。概率和比分都按“视角队”读取，不一定是主队。对外只保留核算需要的回答片段。
-- **有效性。** 按北京时间核验记录时间严格早于开球；“不晚于此时”是采集上界，不是平台签发时间。三项概率须非负、合计 100。同场同模型按存档顺序只收首条有效回答；练习和二次回答不进正式榜。时间过滤不能证明输入内容没有泄漏。
-- **指标。** 胜、平、负三项分别计算预测概率与实际标签（0 或 1）的平方差，再求和。Brier 范围为 0 到 2，越低越好；均匀预测恒为 2/3。它衡量整体概率误差，不是单独的校准误差。方向取最大概率，并列按胜、平、负顺序取首项。以上比较没有使用“赛前热门”基线。
-- **回放。** [单轮表](data/replay.csv)保留席位、动作、赛果和成功标记；[复核表](data/review-pairs.csv)保留原实验认定的有效配对，动作包含主胜、平局、客胜和跳过。两张表来自不同批次，不按场次编号直接拼接。
-
-如果把这套方法用到产品版本评审，我会先比较同一批任务上的覆盖率，再比较有效回答的准确性、延迟和费用。否则，一个更常跳过难题的版本，看起来也可能“更准”。
-
-仅用于模型评测，不提供投注或投资建议。
+The scripts use the Python standard library and archived records. They rebuild the [forecast results](outputs/积分榜.md), [version comparison](outputs/对照组.md) and [historical replay summary](outputs/历史回放.md) without calling a model API.
