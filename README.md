@@ -10,7 +10,7 @@ How well do models express uncertainty, and how often do they revise a decision 
 
 *Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
-[Match intelligence audit · 27 claims from nine models](cases/e03/README.md)
+**Who did the models expect to play?** Doubao and GLM listed Villa defender Ian Maatsen as absent. ChatGPT allowed for his return. All three predicted the same scoreline. [Compare their forecasts with the official team sheet](cases/e03/README.md).
 
 ## Forecast protocol
 
