@@ -22,39 +22,50 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import score  # noqa: E402
 H2 = re.compile(r"^##\s+(E\d+(?:\s*[,，、]\s*E\d+)*)")
 SEG = re.compile(r"【场次】\s*(E\d+)")
-GAP = r"[^\d/／%％]{0,6}?"
 H3 = re.compile(r"^###\s+(.+)$")
-PCT = r"[:：\s]*(\d{1,3})\s*[%％]"
 
 
 def opponent_names(events):
-    return {eid: (ev["side"], ev["opp"]) for eid, ev in events.items()}
+    return {eid: (ev["side"], ev["opp"], ev.get("home", "")) for eid, ev in events.items()}
 
 
-def extract(text, side, opp):
-    """返回 ([视角队胜, 平, 视角队负], 比分, 问题说明)"""
-    lines = text.splitlines()
-    i = next((k for k, l in enumerate(lines) if "概率" in l), None)
-    if i is None:
-        return None, "", "回答里没有【概率】那一行"
-    line = " ".join(lines[i:i + 2])
-    if re.search(r"(?:[-−－]\s*\d+|\d+[.,．]\d+|\d{4,})\s*[%％]", line):
-        return None, "", "概率必须是 0 至 100 的整数"
-    win = re.search(re.escape(side) + GAP + "胜" + PCT, line)
-    draw = re.search("平局?" + PCT, line)
-    lose = re.search(re.escape(opp) + GAP + PCT, line)
-    if win and draw and lose:
-        probs = [int(win.group(1)), int(draw.group(1)), int(lose.group(1))]
-    else:
-        nums = re.findall(r"(\d{1,3})\s*[%％]", line)
-        if len(nums) < 3:
-            return None, "", "没找到完整的三项概率"
-        probs = [int(x) for x in nums[:3]]
+def extract(text, side, opp, home=""):
+    """Read labelled outcomes and express goals from the nominated team's perspective."""
+    names = {side: "win", opp: "loss"}
+    if home in names:
+        away = opp if home == side else side
+        names.update({"主": names[home], "客": names[away],
+                      "主队": names[home], "客队": names[away]})
+    if "AEK雅典" in names:
+        names["AEK"] = names["AEK雅典"]
+    teams = "|".join(re.escape(name) for name in sorted(names, key=len, reverse=True))
+    field = re.search(r"【概率】([^【]+)", text)
+    if not field:
+        return None, "", "缺少概率字段"
+    raw = field.group(1).strip()
+    pattern = rf"(?:(?P<team>{teams})胜|(?P<draw>平局?))\s*[:：]?\s*(?P<value>\d{{1,3}})\s*[%％]"
+    values = {}
+    for match in re.finditer(pattern, raw):
+        key = "draw" if match["draw"] else names[match["team"]]
+        if key in values:
+            return None, "", "重复的概率标签，请复核"
+        values[key] = int(match["value"])
+    # Every percentage must be part of exactly one labelled outcome.
+    residue = re.sub(pattern, "", raw)
+    if set(values) != {"win", "draw", "loss"} or re.search(r"[0-9%％]", residue):
+        return None, "", "不能唯一确定三项概率的球队顺序，请复核"
 
-    sline = next((l for l in text.splitlines() if "比分" in l), "")
-    m = re.search(re.escape(side) + r"\s*(\d+)\s*[-–—:：比]\s*(\d+)", sline) or re.search(r"(\d+)\s*[-–—:：比]\s*(\d+)", sline)
-    sc = f"{m.group(1)}-{m.group(2)}" if m else ""
-    return probs, sc, ""
+    score_field = re.search(r"【最可能比分】([^【\n]+)", text)
+    goals = ""
+    if score_field:
+        match = re.fullmatch(rf"\s*({teams})\s*(\d+)\s*[-–—:：比]\s*(\d+)\s*({teams})\s*", score_field[1])
+        if not match or names[match[1]] == names[match[4]]:
+            return None, "", "比分球队顺序不明确，请复核"
+        left, right = match[2], match[3]
+        if names[match[1]] == "loss":
+            left, right = right, left
+        goals = f"{left}-{right}"
+    return [values["win"], values["draw"], values["loss"]], goals, ""
 
 
 def parse_archive(path, opps):

@@ -80,6 +80,8 @@ A separate batch paired first and revised decisions. A revision includes switchi
 
 The observed difference between the first two groups was 3.39 percentage points. The rates describe behavior among valid pairs in each condition. They do not establish that peer information caused a change or improved accuracy. [Review pairs](data/review-pairs.csv) · [Replay summary](outputs/历史回放.md)
 
+Of the 31 revisions with peer feedback and fixed prices, 19 switched from a pick to a skip (15 had initially picked correctly), 8 switched from a skip to a pick, and 4 changed direction while still answering. Thus 27/31 revisions changed participation. Under review alone, 19/22 revisions changed participation. These are proportions among revisions, not among all review attempts.
+
 **Worked example.** In the Serbia–Switzerland replay (condition A, match 4), DeepSeek initially selected Switzerland, the recorded winner. After review it selected a draw, the majority choice. Peer decisions and the price both changed in this condition, so the record identifies the revision but leaves its cause unresolved. [Paired decision record](data/review-pairs.csv)
 
 ## Scope and limitations

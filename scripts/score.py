@@ -51,6 +51,7 @@ def load_events():
             "name": r["比赛"].strip(),
             "side": (r.get("视角队") or "皇马").strip(),
             "opp": r["对手"].strip(),
+            "home": (r.get("主队") or "").strip(),
             "kickoff": parse_time(r["开球_北京"]),
             "result": res,
             "score": (r["比分"] or "").strip(),
