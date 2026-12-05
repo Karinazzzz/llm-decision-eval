@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" role="img">
+<title>Pooled outcome calibration across six fixtures</title>
+<rect width="520" height="350" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#17263a">
+<text x="62" y="23">Observed frequency (%)</text>
+<text x="260" y="341" text-anchor="middle">Mean forecast probability (%)</text>
+<path d="M62 293.0H462 M62 43V293" stroke="#e0e5ea"/>
+<text x="52" y="297.0" text-anchor="end">0</text>
+<text x="62" y="315" text-anchor="middle">0</text>
+<path d="M62 243.0H462 M142 43V293" stroke="#e0e5ea"/>
+<text x="52" y="247.0" text-anchor="end">20</text>
+<text x="142" y="315" text-anchor="middle">20</text>
+<path d="M62 193.0H462 M222 43V293" stroke="#e0e5ea"/>
+<text x="52" y="197.0" text-anchor="end">40</text>
+<text x="222" y="315" text-anchor="middle">40</text>
+<path d="M62 143.0H462 M302 43V293" stroke="#e0e5ea"/>
+<text x="52" y="147.0" text-anchor="end">60</text>
+<text x="302" y="315" text-anchor="middle">60</text>
+<path d="M62 93.0H462 M382 43V293" stroke="#e0e5ea"/>
+<text x="52" y="97.0" text-anchor="end">80</text>
+<text x="382" y="315" text-anchor="middle">80</text>
+<path d="M62 43.0H462 M462 43V293" stroke="#e0e5ea"/>
+<text x="52" y="47.0" text-anchor="end">100</text>
+<text x="462" y="315" text-anchor="middle">100</text>
+<path d="M62 293L462 43" stroke="#667688" stroke-dasharray="5 4"/>
+<circle cx="118.27" cy="275.95" r="5" fill="#126e70"/>
+<text x="126.27" y="270.95">n=44</text>
+<circle cx="169.03" cy="207.29" r="5" fill="#126e70"/>
+<text x="177.03" y="202.29">n=70</text>
+<circle cx="263.09" cy="270.27" r="5" fill="#126e70"/>
+<text x="271.09" y="265.27">n=22</text>
+<circle cx="337.04" cy="53.00" r="5" fill="#126e70"/>
+<text x="345.04" y="48.00">n=25</text>
+<circle cx="394.00" cy="43.00" r="5" fill="#126e70"/>
+<text x="402.00" y="38.00">n=1</text>
+</g></svg>

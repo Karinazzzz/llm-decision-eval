@@ -2,6 +2,12 @@
 
 [中文版](README.zh-CN.md) · [Explore the evidence audit](cases/e03/README.md) · [Reproduce the study](#reproducibility)
 
+> **At a glance**
+>
+> **Business** · When an AI reviewer can abstain, measure how often it answers alongside how often its answers are correct.
+>
+> **Engineering** · Timestamp, probability and duplicate checks precede multiclass Brier scoring. A separate historical replay tracks how each seat changes its decision.
+
 **With prices held fixed and peer opinions visible (group B), models withdrew 19 picks. Fifteen would have been correct. After review, the models made 11 fewer picks and accuracy on the picks they made fell from 59.9% to 58.5%.**
 
 I paired each initial decision with the revised decision from the same model seat on the same fixture, then counted participation and correctness separately. The table uses the historical replay dataset.
@@ -33,6 +39,14 @@ The six-event sample illustrates how to examine agreement. Estimating its long-r
 
 ## Forecast protocol
 
+```mermaid
+flowchart LR
+    A[Pre-match forecasts] --> B[Time, probability and duplicate checks]
+    B --> C[Brier scores and calibration bins]
+    D[Historical review pairs] --> E[Compare decisions within each seat and fixture]
+    E --> F[Transition matrix and group comparisons]
+```
+
 Each model received the same [prompt](prompts/提示词.md) in a fresh conversation and supplied three probabilities and an exact score. Outcomes are defined from the perspective of the team named in the prompt. The analysis retains the first eligible response per model and fixture: its recorded time must precede kickoff, and its probabilities must be nonnegative and sum to 100%. Nine practice responses and one version comparison are excluded. The resulting 54 forecasts share six observed outcomes. [Archived responses](archives/) · [Fixture register](data/events.csv) · [Scored forecasts](data/predictions.csv)
 
 For each match, the **Brier score** sums the squared differences between the forecast probabilities and the observed outcome indicators across win, draw and loss. Scores range from 0 to 2, with lower values indicating smaller probability errors. Each fixture receives equal weight in the model average. Outcome accuracy counts the most probable outcome (ties resolved in win, draw, loss order), while exact-score accuracy counts matches where both goal totals were correct.
@@ -46,6 +60,12 @@ For each match, the **Brier score** sums the squared differences between the for
 | Uniform forecast | 0.667 | — | — |
 
 DeepSeek led after five fixtures. The sixth moved GLM into first place. The full table reports all nine models and the underlying forecasts for each match. [Full results](outputs/积分榜.md)
+
+### Do forecast probabilities match observed frequencies?
+
+![Observed outcome frequency against mean forecast probability](assets/calibration.svg)
+
+Each forecast contributes three probabilities, one per outcome. Points below the diagonal indicate that the average forecast probability exceeded the observed frequency in that bin. Bins span 20 percentage points, with boundary values assigned to the higher bin and 100% to the last bin. All 162 values share six fixtures. The highest bin contains a single value, so this diagram describes calibration within this sample.
 
 ## Match-level evidence
 
@@ -92,9 +112,34 @@ A separate batch paired first and revised decisions. A revision includes switchi
 | Peer decisions, price held fixed | 31/279 | 11.11% |
 | Peer decisions and a price change | 44/263 | 16.73% |
 
-The observed difference between the first two groups was 3.39 percentage points. The rates describe behavior among valid pairs in each condition. They do not establish that peer information caused a change or improved accuracy. [Review pairs](data/review-pairs.csv) · [Replay summary](outputs/历史回放.md)
+### How much did revision rates differ?
 
-Of the 31 revisions with peer feedback and fixed prices, 19 switched from a pick to a skip (15 had initially picked correctly), 8 switched from a skip to a pick, and 4 changed direction while still answering. Thus 27/31 revisions changed participation. Under review alone, 19/22 revisions changed participation. These are proportions among revisions, not among all review attempts.
+| Comparison | Difference (pp) | 95% Wald interval (pp) | Two-sided Fisher p |
+|---|---:|---:|---:|
+| B − C | +3.39 | [-1.42, +8.21] | 0.1945 |
+| A − C | +9.01 | [+3.54, +14.48] | 0.0015 |
+| A − B | +5.62 | [-0.21, +11.45] | 0.0627 |
+
+These exploratory estimates treat valid pairs as independent, with no adjustment for multiple comparisons or repeated fixtures and model seats. Under that assumption only A versus C crosses the 0.05 threshold. A changes peer information and price together, so this comparison cannot isolate either effect.
+
+### Decision transitions in group B
+
+Rows show initial decisions and columns show revised decisions. Diagonal entries are unchanged.
+
+| | HOME | DRAW | AWAY | SKIP |
+|---|---:|---:|---:|---:|
+| HOME | 138 | 1 | 0 | 18 |
+| DRAW | 0 | 16 | 0 | 1 |
+| AWAY | 0 | 3 | 80 | 0 |
+| SKIP | 2 | 0 | 6 | 14 |
+
+| Revision type | Count out of 31 revisions | Share |
+|---|---:|---:|
+| Pick → skip | 19 (15 initially correct) | 61.3% |
+| Skip → pick | 8 | 25.8% |
+| Pick → different outcome | 4 | 12.9% |
+
+Participation changed in 27/31 revisions (87.1%) here and in 19/22 revisions under review alone. Saving the independent first answer makes withdrawals distinguishable from switches between outcomes. [CSV](data/review-pairs.csv)
 
 **Worked example.** In the Serbia–Switzerland replay (condition A, match 4), DeepSeek initially selected Switzerland, the recorded winner. After review it selected a draw, the majority choice. Peer decisions and the price both changed in this condition, so the record identifies the revision but leaves its cause unresolved. [Paired decision record](data/review-pairs.csv)
 
@@ -110,6 +155,7 @@ From the repository root, run:
 python3 scripts/aggregate.py
 python3 scripts/compare.py
 python3 scripts/replay.py
+python3 scripts/review_statistics.py
 ```
 
 The scripts use the Python standard library and archived records. They rebuild the [forecast results](outputs/积分榜.md), [version comparison](outputs/对照组.md) and [historical replay summary](outputs/历史回放.md) without calling a model API.
