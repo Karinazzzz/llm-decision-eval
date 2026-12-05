@@ -1,6 +1,20 @@
-# When Nine Models Agree
+# What changes when a model revises its forecast?
 
 [中文版](README.zh-CN.md) · [Explore the evidence audit](cases/e03/README.md) · [Reproduce the study](#reproducibility)
+
+**With prices held fixed and peer opinions visible (group B), models withdrew 19 picks. Fifteen would have been correct. After review, the models made 11 fewer picks and accuracy on the picks they made fell from 59.9% to 58.5%.**
+
+I paired each initial decision with the revised decision from the same model seat on the same fixture, then counted participation and correctness separately. The table uses the historical replay dataset.
+
+| Review condition | Valid pairs | Picks made | Correct picks | Coverage | Accuracy on picks |
+|---|---:|---:|---:|---:|---:|
+| A · Peers and price change | 263 | 232 → 216 | 154 → 139 | 88.2% → 82.1% | 66.4% → 64.4% |
+| B · Peers, fixed prices | 279 | 257 → 246 | 154 → 144 | 92.1% → 88.2% | 59.9% → 58.5% |
+| C · Review alone | 285 | 248 → 245 | 157 → 157 | 87.0% → 86.0% | 63.3% → 64.1% |
+
+Arrows run from initial to revised decisions. Coverage divides picks by valid pairs. Accuracy divides correct picks by picks made. Of the eight new picks in B, two were correct. Of four switches between outcomes, three corrected an error and one stayed wrong. Together with the withdrawals, this accounts for ten fewer correct picks. Group comparisons are descriptive. Several model seats share each fixture. [Paired decisions](data/review-pairs.csv) · [Reproduce the counts](scripts/replay.py)
+
+## A separate six-fixture forecasting study
 
 **On five of six events, all nine language models picked the same outcome. Their unanimous pick was right three times and wrong twice.**
 

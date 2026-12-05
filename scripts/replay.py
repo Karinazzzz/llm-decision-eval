@@ -38,6 +38,19 @@ def main():
         participation = len(stopped) + started
         lines.append(f"| {arm} | {len(changes)} | {len(stopped)}（{previously_correct}） | {started} | "
                      f"{len(changes)-participation} | {participation}/{len(changes)} |")
+    lines.extend(["", "## 复核前后覆盖率与命中率", "", "分母为同一批有效配对。覆盖率按作答数 / 配对数计算，命中率按答对数 / 作答数计算。", "",
+                  "| 组 | 有效配对 | 作答数（前 → 后） | 答对数（前 → 后） | 覆盖率（前 → 后） | 命中率（前 → 后） |",
+                  "|---|---:|---:|---:|---:|---:|"])
+    for arm in ("A", "B", "C"):
+        group = [r for r in pairs if r["arm"] == arm]
+        counts = []
+        for stage in ("blind", "final"):
+            answered = [r for r in group if r[stage] != "SKIP"]
+            correct = sum(r[stage] == r["actual"] for r in answered)
+            counts.append((len(answered), correct, f"{len(answered)/len(group):.1%}",
+                           f"{correct/len(answered):.1%}" if answered else "—"))
+        cells = [f"{before} → {after}" for before, after in zip(*counts)]
+        lines.append(f"| {arm} | {len(group)} | " + " | ".join(cells) + " |")
     output = ROOT / 'outputs' / '历史回放.md'
     output.parent.mkdir(exist_ok=True)
     output.write_text('\n'.join(lines) + '\n', encoding='utf-8')
