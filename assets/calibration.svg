@@ -23,14 +23,14 @@
 <text x="52" y="47.0" text-anchor="end">100</text>
 <text x="462" y="315" text-anchor="middle">100</text>
 <path d="M62 293L462 43" stroke="#667688" stroke-dasharray="5 4"/>
-<circle cx="118.27" cy="275.95" r="5" fill="#126e70"/>
-<text x="126.27" y="270.95">n=44</text>
-<circle cx="169.03" cy="207.29" r="5" fill="#126e70"/>
-<text x="177.03" y="202.29">n=70</text>
-<circle cx="263.09" cy="270.27" r="5" fill="#126e70"/>
-<text x="271.09" y="265.27">n=22</text>
-<circle cx="337.04" cy="53.00" r="5" fill="#126e70"/>
-<text x="345.04" y="48.00">n=25</text>
-<circle cx="394.00" cy="43.00" r="5" fill="#126e70"/>
-<text x="402.00" y="38.00">n=1</text>
+<circle cx="118.27" cy="275.95" r="6.63" fill="#126e70"/>
+<text x="129.27" y="270.95">n=44</text>
+<circle cx="169.03" cy="207.29" r="8.37" fill="#126e70"/>
+<text x="180.03" y="202.29">n=70</text>
+<circle cx="263.09" cy="270.27" r="4.69" fill="#126e70"/>
+<text x="274.09" y="265.27">n=22</text>
+<circle cx="337.04" cy="53.00" r="5.00" fill="#126e70"/>
+<text x="348.04" y="48.00">n=25</text>
+<circle cx="394.00" cy="43.00" r="2.00" fill="#126e70"/>
+<text x="405.00" y="38.00">n=1</text>
 </g></svg>

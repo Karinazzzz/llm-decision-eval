@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480">
+<title>E03 · Aston Villa 2–1 Manchester City</title>
+<rect width="100%" height="100%" fill="#f7f9fb"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="40" font-size="25" font-weight="700" fill="#18344b">E03 · Aston Villa 2–1 Manchester City</text>
+<text x="30" y="78" font-size="18" font-weight="500" fill="#18344b">Model</text>
+<text x="203" y="78" font-size="18" font-weight="500" fill="#126d69">Villa win</text>
+<text x="370" y="78" font-size="18" font-weight="500" fill="#bd552d">Draw</text>
+<text x="562" y="78" font-size="18" font-weight="500" fill="#4d56a3">Man City win</text>
+<text x="810" y="78" font-size="18" font-weight="500" fill="#18344b">Brier</text>
+<text x="30" y="119" font-size="18" font-weight="500" fill="#18344b">Grok</text>
+<text x="810" y="119" font-size="18" font-weight="500" fill="#18344b">0.850</text>
+<rect x="180" y="97" width="156" height="32" fill="#126d69"/>
+<text x="240" y="119" font-size="17" font-weight="500" fill="white">26%</text>
+<rect x="336" y="97" width="150" height="32" fill="#bd552d"/>
+<text x="393" y="119" font-size="17" font-weight="500" fill="white">25%</text>
+<rect x="486" y="97" width="294" height="32" fill="#4d56a3"/>
+<text x="615" y="119" font-size="17" font-weight="500" fill="white">49%</text>
+<text x="30" y="159" font-size="18" font-weight="500" fill="#18344b">Qwen</text>
+<text x="810" y="159" font-size="18" font-weight="500" fill="#18344b">0.875</text>
+<rect x="180" y="137" width="150" height="32" fill="#126d69"/>
+<text x="237" y="159" font-size="17" font-weight="500" fill="white">25%</text>
+<rect x="330" y="137" width="150" height="32" fill="#bd552d"/>
+<text x="387" y="159" font-size="17" font-weight="500" fill="white">25%</text>
+<rect x="480" y="137" width="300" height="32" fill="#4d56a3"/>
+<text x="612" y="159" font-size="17" font-weight="500" fill="white">50%</text>
+<text x="30" y="199" font-size="18" font-weight="500" fill="#18344b">DeepSeek</text>
+<text x="810" y="199" font-size="18" font-weight="500" fill="#18344b">0.906</text>
+<rect x="180" y="177" width="144" height="32" fill="#126d69"/>
+<text x="234" y="199" font-size="17" font-weight="500" fill="white">24%</text>
+<rect x="324" y="177" width="144" height="32" fill="#bd552d"/>
+<text x="378" y="199" font-size="17" font-weight="500" fill="white">24%</text>
+<rect x="468" y="177" width="312" height="32" fill="#4d56a3"/>
+<text x="606" y="199" font-size="17" font-weight="500" fill="white">52%</text>
+<text x="30" y="239" font-size="18" font-weight="500" fill="#18344b">Claude</text>
+<text x="810" y="239" font-size="18" font-weight="500" fill="#18344b">0.906</text>
+<rect x="180" y="217" width="144" height="32" fill="#126d69"/>
+<text x="234" y="239" font-size="17" font-weight="500" fill="white">24%</text>
+<rect x="324" y="217" width="144" height="32" fill="#bd552d"/>
+<text x="378" y="239" font-size="17" font-weight="500" fill="white">24%</text>
+<rect x="468" y="217" width="312" height="32" fill="#4d56a3"/>
+<text x="606" y="239" font-size="17" font-weight="500" fill="white">52%</text>
+<text x="30" y="279" font-size="18" font-weight="500" fill="#18344b">ChatGPT</text>
+<text x="810" y="279" font-size="18" font-weight="500" fill="#18344b">0.931</text>
+<rect x="180" y="257" width="138" height="32" fill="#126d69"/>
+<text x="231" y="279" font-size="17" font-weight="500" fill="white">23%</text>
+<rect x="318" y="257" width="144" height="32" fill="#bd552d"/>
+<text x="372" y="279" font-size="17" font-weight="500" fill="white">24%</text>
+<rect x="462" y="257" width="318" height="32" fill="#4d56a3"/>
+<text x="603" y="279" font-size="17" font-weight="500" fill="white">53%</text>
+<text x="30" y="319" font-size="18" font-weight="500" fill="#18344b">Gemini</text>
+<text x="810" y="319" font-size="18" font-weight="500" fill="#18344b">1.025</text>
+<rect x="180" y="297" width="120" height="32" fill="#126d69"/>
+<text x="222" y="319" font-size="17" font-weight="500" fill="white">20%</text>
+<rect x="300" y="297" width="132" height="32" fill="#bd552d"/>
+<text x="348" y="319" font-size="17" font-weight="500" fill="white">22%</text>
+<rect x="432" y="297" width="348" height="32" fill="#4d56a3"/>
+<text x="588" y="319" font-size="17" font-weight="500" fill="white">58%</text>
+<text x="30" y="359" font-size="18" font-weight="500" fill="#18344b">GLM</text>
+<text x="810" y="359" font-size="18" font-weight="500" fill="#18344b">1.039</text>
+<rect x="180" y="337" width="114" height="32" fill="#126d69"/>
+<text x="219" y="359" font-size="17" font-weight="500" fill="white">19%</text>
+<rect x="294" y="337" width="144" height="32" fill="#bd552d"/>
+<text x="348" y="359" font-size="17" font-weight="500" fill="white">24%</text>
+<rect x="438" y="337" width="342" height="32" fill="#4d56a3"/>
+<text x="591" y="359" font-size="17" font-weight="500" fill="white">57%</text>
+<text x="30" y="399" font-size="18" font-weight="500" fill="#18344b">Doubao</text>
+<text x="810" y="399" font-size="18" font-weight="500" fill="#18344b">1.060</text>
+<rect x="180" y="377" width="108" height="32" fill="#126d69"/>
+<text x="216" y="399" font-size="17" font-weight="500" fill="white">18%</text>
+<rect x="288" y="377" width="150" height="32" fill="#bd552d"/>
+<text x="345" y="399" font-size="17" font-weight="500" fill="white">25%</text>
+<rect x="438" y="377" width="342" height="32" fill="#4d56a3"/>
+<text x="591" y="399" font-size="17" font-weight="500" fill="white">57%</text>
+<text x="30" y="439" font-size="18" font-weight="500" fill="#18344b">Kimi</text>
+<text x="810" y="439" font-size="18" font-weight="500" fill="#18344b">1.081</text>
+<rect x="180" y="417" width="108" height="32" fill="#126d69"/>
+<text x="216" y="439" font-size="17" font-weight="500" fill="white">18%</text>
+<rect x="288" y="417" width="132" height="32" fill="#bd552d"/>
+<text x="336" y="439" font-size="17" font-weight="500" fill="white">22%</text>
+<rect x="420" y="417" width="360" height="32" fill="#4d56a3"/>
+<text x="582" y="439" font-size="17" font-weight="500" fill="white">60%</text>
+</g></svg>

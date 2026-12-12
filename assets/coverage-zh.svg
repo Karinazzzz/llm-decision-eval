@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480">
+<title>复核前后，覆盖率和命中率怎样变化？</title>
+<rect width="100%" height="100%" fill="#f7f9fb"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="40" font-size="25" font-weight="700" fill="#18344b">复核前后，覆盖率和命中率怎样变化？</text>
+<text x="35" y="78" font-size="18" font-weight="500" fill="#18344b">已作答命中率 (%)</text>
+<text x="510" y="78" font-size="18" font-weight="500" fill="#18344b">空心为初答，实心为复核</text>
+<text x="44" y="396" font-size="18" font-weight="500" fill="#18344b">58</text>
+<path d="M80 390H885" stroke="#cbd8df"/>
+<text x="44" y="340" font-size="18" font-weight="500" fill="#18344b">60</text>
+<path d="M80 334H885" stroke="#cbd8df"/>
+<text x="44" y="284" font-size="18" font-weight="500" fill="#18344b">62</text>
+<path d="M80 278H885" stroke="#cbd8df"/>
+<text x="44" y="228" font-size="18" font-weight="500" fill="#18344b">64</text>
+<path d="M80 222H885" stroke="#cbd8df"/>
+<text x="44" y="172" font-size="18" font-weight="500" fill="#18344b">66</text>
+<path d="M80 166H885" stroke="#cbd8df"/>
+<text x="44" y="116" font-size="18" font-weight="500" fill="#18344b">68</text>
+<path d="M80 110H885" stroke="#cbd8df"/>
+<text x="80" y="420" font-size="18" font-weight="500" fill="#18344b">80</text>
+<text x="192" y="420" font-size="18" font-weight="500" fill="#18344b">82</text>
+<text x="304" y="420" font-size="18" font-weight="500" fill="#18344b">84</text>
+<text x="416" y="420" font-size="18" font-weight="500" fill="#18344b">86</text>
+<text x="528" y="420" font-size="18" font-weight="500" fill="#18344b">88</text>
+<text x="640" y="420" font-size="18" font-weight="500" fill="#18344b">90</text>
+<text x="752" y="420" font-size="18" font-weight="500" fill="#18344b">92</text>
+<text x="864" y="420" font-size="18" font-weight="500" fill="#18344b">94</text>
+<text x="355" y="458" font-size="18" font-weight="500" fill="#18344b">作答覆盖率 (%)</text>
+<path d="M549.9239543726238 155.37931034482756 L209.23954372623587 212.14814814814827" stroke="#126d69" stroke-width="4"/>
+<circle cx="549.9239543726238" cy="155.37931034482756" r="7" stroke="#126d69" stroke-width="3" fill="white"/>
+<circle cx="209.23954372623587" cy="212.14814814814827" r="8" fill="#126d69"/>
+<text x="564.9239543726238" y="161.37931034482756" font-size="22" font-weight="700" fill="#126d69">A</text>
+<path d="M768.4229390681006 336.17898832684824 L547.6344086021505 374.9756097560977" stroke="#bd552d" stroke-width="4"/>
+<circle cx="768.4229390681006" cy="336.17898832684824" r="7" stroke="#bd552d" stroke-width="3" fill="white"/>
+<circle cx="547.6344086021505" cy="374.9756097560977" r="8" fill="#bd552d"/>
+<text x="783.4229390681006" y="342.17898832684824" font-size="22" font-weight="700" fill="#bd552d">B</text>
+<path d="M482.9824561403509 241.41935483870972 L424.0350877192982 219.71428571428584" stroke="#4d56a3" stroke-width="4"/>
+<circle cx="482.9824561403509" cy="241.41935483870972" r="7" stroke="#4d56a3" stroke-width="3" fill="white"/>
+<circle cx="424.0350877192982" cy="219.71428571428584" r="8" fill="#4d56a3"/>
+<text x="497.9824561403509" y="247.41935483870972" font-size="22" font-weight="700" fill="#4d56a3">C</text>
+</g></svg>

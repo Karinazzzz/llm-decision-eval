@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 375">
+<title>Group B · Peer feedback at fixed prices</title>
+<rect width="100%" height="100%" fill="#f7f9fb"/>
+<g font-family="Arial, sans-serif">
+<text x="30" y="40" font-size="25" font-weight="700" fill="#18344b">Group B · Peer feedback at fixed prices</text>
+<text x="32" y="185" font-size="50" font-weight="700" fill="#18344b">31</text>
+<text x="32" y="218" font-size="18" font-weight="500" fill="#18344b">revisions</text>
+<path d="M152 98 C280 98 320 66 458 66 v133 C320 199 280 231 152 231Z" fill="#126d69" opacity=".78"/>
+<text x="482" y="138.5" font-size="19" font-weight="700" fill="#126d69">19  Withdrawn</text>
+<text x="698" y="138.5" font-size="18" font-weight="500" fill="#18344b">15 initially correct</text>
+<path d="M152 231 C280 231 320 231 458 231 v56 C320 287 280 287 152 287Z" fill="#bd552d" opacity=".78"/>
+<text x="482" y="265.0" font-size="19" font-weight="700" fill="#bd552d">8  New picks</text>
+<text x="698" y="265.0" font-size="18" font-weight="500" fill="#18344b">2 correct after review</text>
+<path d="M152 287 C280 287 320 319 458 319 v28 C320 347 280 315 152 315Z" fill="#4d56a3" opacity=".78"/>
+<text x="482" y="339.0" font-size="19" font-weight="700" fill="#4d56a3">4  Switched outcome</text>
+<text x="698" y="339.0" font-size="18" font-weight="500" fill="#18344b">3 correct after review</text>
+</g></svg>

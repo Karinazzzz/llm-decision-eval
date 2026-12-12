@@ -10,6 +10,8 @@
 
 **With prices held fixed and peer opinions visible (group B), models withdrew 19 picks. Fifteen would have been correct. After review, the models made 11 fewer picks and accuracy on the picks they made fell from 59.9% to 58.5%.**
 
+![How 31 decisions changed in group B](assets/revisions.svg)
+
 I paired each initial decision with the revised decision from the same model seat on the same fixture, then counted participation and correctness separately. The table uses the historical replay dataset.
 
 | Review condition | Valid pairs | Picks made | Correct picks | Coverage | Accuracy on picks |
@@ -20,11 +22,15 @@ I paired each initial decision with the revised decision from the same model sea
 
 Arrows run from initial to revised decisions. Coverage divides picks by valid pairs. Accuracy divides correct picks by picks made. Of the eight new picks in B, two were correct. Of four switches between outcomes, three corrected an error and one stayed wrong. Together with the withdrawals, this accounts for ten fewer correct picks. Group comparisons are descriptive. Several model seats share each fixture. [Paired decisions](data/review-pairs.csv) · [Reproduce the counts](scripts/replay.py)
 
+![Coverage and conditional accuracy by arm](assets/coverage.svg)
+
 ## A separate six-fixture forecasting study
 
 **On five of six events, all nine language models picked the same outcome. Their unanimous pick was right three times and wrong twice.**
 
 ![The nine evaluated models portrayed by their community character designs](assets/nine-models-lineup.png)
+
+*These nine models took part in the six pre-match forecasts. The revision counts above come from a separate historical replay.*
 
 
 How much confidence should agreement earn? This project studies the reliability of model decisions from three angles. Football provides a test setting where forecasts can be recorded before an event and scored once the outcome is known.
@@ -65,6 +71,8 @@ DeepSeek led after five fixtures. The sixth moved GLM into first place. The full
 
 ![Observed outcome frequency against mean forecast probability](assets/calibration.svg)
 
+Larger dots indicate more observations per bin.
+
 Each forecast contributes three probabilities, one per outcome. Points below the diagonal indicate that the average forecast probability exceeded the observed frequency in that bin. Bins span 20 percentage points, with boundary values assigned to the higher bin and 100% to the last bin. All 162 values share six fixtures. The highest bin contains a single value, so this diagram describes calibration within this sample.
 
 ## Match-level evidence
@@ -82,9 +90,9 @@ Table 1 covers **every scored fixture**. Scores below follow the displayed team 
 
 ### E03 · Scoring a shared error
 
-![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/dashboard-preview.png)
+![Outcome probabilities and Brier scores for nine forecasts of Aston Villa versus Manchester City](assets/e03.svg)
 
-*Figure 1. All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
+*E03 · All nine models favored Manchester City. The fixture register records a 2–1 Aston Villa win. Grok assigned 26% to Villa and scored 0.850, while Kimi assigned 18% and scored 1.081. Both missed the winner. The score distinguishes their full three-outcome distributions.*
 
 For Grok, the forecast vector in Villa win, draw, City win order was (0.26, 0.25, 0.49). The observed vector was (1, 0, 0), giving a Brier score of (0.26 − 1)² + 0.25² + 0.49² = 0.8502.
 
@@ -156,6 +164,7 @@ python3 scripts/aggregate.py
 python3 scripts/compare.py
 python3 scripts/replay.py
 python3 scripts/review_statistics.py
+python3 scripts/review_figures.py
 ```
 
 The scripts use the Python standard library and archived records. They rebuild the [forecast results](outputs/积分榜.md), [version comparison](outputs/对照组.md) and [historical replay summary](outputs/历史回放.md) without calling a model API.

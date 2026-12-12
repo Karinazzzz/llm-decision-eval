@@ -44,8 +44,8 @@ def calibration():
             p = sum(v for v, _ in group)/len(group)
             f = sum(hit for _, hit in group)/len(group)
             x, y = 62+400*p, 293-250*f
-            svg.extend([f'<circle cx="{x:.2f}" cy="{y:.2f}" r="5" fill="#126e70"/>',
-                        f'<text x="{x+8:.2f}" y="{y-5:.2f}">n={len(group)}</text>'])
+            svg.extend([f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{max(2, len(group)**0.5):.2f}" fill="#126e70"/>',
+                        f'<text x="{x+11:.2f}" y="{y-5:.2f}">n={len(group)}</text>'])
     (ROOT/'assets'/'calibration.svg').write_text('\n'.join(svg+['</g></svg>'])+'\n')
     print("Probability counts by 20-point bin:", [len(b) for b in bins])
 
